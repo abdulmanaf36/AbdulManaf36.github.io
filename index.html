@@ -1,625 +1,2692 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-VVF6HE75EV"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-VVF6HE75EV');</script>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Abdul Manaf — AI Researcher & Engineer. Computer Vision, Medical Imaging, VLMs. PhD Applicant based in Gjøvik, Norway." />
-  <title>Abdul Manaf | AI Researcher</title>
-  <link rel="shortcut icon" href="./assets/images/Manaf.jpg" type="image/x-icon" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet" />
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-  <script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-  <style>
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    :root{
-      --bg:#f8f7f4;--surface:#ffffff;--border:#e4e1d9;--border2:#ccc9c0;
-      --text:#1c1c1a;--muted:#6a6a65;--light:#9a9a94;
-      --accent:#1a4f7a;--accent-lt:#ddeaf5;
-      --gold:#c8a63a;--gold-lt:#fdf4dc;
-      --green:#1c6b42;--green-lt:#d8f0e5;
-      --tag:#f0ede5;--tag-t:#4a4844;
-      --max-w:880px;--sidebar:230px;
-      --serif:'EB Garamond',Georgia,serif;--sans:'DM Sans',system-ui,sans-serif;
-    }
-    html{font-size:16px;scroll-behavior:smooth}
-    body{font-family:var(--sans);background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
-    a{color:var(--accent);text-decoration:none}
-    a:hover{text-decoration:underline;text-underline-offset:3px}
-    img{display:block}
+  <head>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-VVF6HE75EV"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-VVF6HE75EV");
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Abdul Manaf — AI Researcher & Engineer. Computer Vision, Medical Imaging, VLMs. PhD Applicant based in Gjøvik, Norway."
+    />
+    <title>Abdul Manaf | AI Researcher</title>
+    <link
+      rel="shortcut icon"
+      href="./assets/images/Manaf.jpg"
+      type="image/x-icon"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+    <script
+      type="text/javascript"
+      async
+      src="//cdn.credly.com/assets/utilities/embed.js"
+    ></script>
+    <style>
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        --bg: #f8f7f4;
+        --surface: #ffffff;
+        --border: #e4e1d9;
+        --border2: #ccc9c0;
+        --text: #1c1c1a;
+        --muted: #6a6a65;
+        --light: #9a9a94;
+        --accent: #1a4f7a;
+        --accent-lt: #ddeaf5;
+        --gold: #c8a63a;
+        --gold-lt: #fdf4dc;
+        --green: #1c6b42;
+        --green-lt: #d8f0e5;
+        --tag: #f0ede5;
+        --tag-t: #4a4844;
+        --max-w: 880px;
+        --sidebar: 230px;
+        --serif: "EB Garamond", Georgia, serif;
+        --sans: "DM Sans", system-ui, sans-serif;
+      }
+      html {
+        font-size: 16px;
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: var(--sans);
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      img {
+        display: block;
+      }
 
-    /* Nav */
-    .topnav{position:sticky;top:0;z-index:200;background:rgba(248,247,244,0.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
-    .topnav-inner{max-width:var(--max-w);margin:0 auto;padding:0 1.5rem;display:flex;align-items:center;justify-content:space-between;height:50px}
-    .topnav-name{font-family:var(--serif);font-size:1rem;font-weight:500;white-space:nowrap}
-    .topnav-links{display:flex;list-style:none;gap:0.1rem}
-    .topnav-links button{background:none;border:none;cursor:pointer;font-family:var(--sans);font-size:0.78rem;color:var(--muted);padding:0.3rem 0.6rem;border-radius:4px;transition:background .15s,color .15s}
-    .topnav-links button:hover,.topnav-links button.active{background:var(--accent-lt);color:var(--accent)}
+      /* Nav */
+      .topnav {
+        position: sticky;
+        top: 0;
+        z-index: 200;
+        background: rgba(248, 247, 244, 0.94);
+        backdrop-filter: blur(12px);
+        border-bottom: 1px solid var(--border);
+      }
+      .topnav-inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 50px;
+      }
+      .topnav-name {
+        font-family: var(--serif);
+        font-size: 1rem;
+        font-weight: 500;
+        white-space: nowrap;
+      }
+      .topnav-links {
+        display: flex;
+        list-style: none;
+        gap: 0.1rem;
+      }
+      .topnav-links button {
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-family: var(--sans);
+        font-size: 0.78rem;
+        color: var(--muted);
+        padding: 0.3rem 0.6rem;
+        border-radius: 4px;
+        transition:
+          background 0.15s,
+          color 0.15s;
+      }
+      .topnav-links button:hover,
+      .topnav-links button.active {
+        background: var(--accent-lt);
+        color: var(--accent);
+      }
 
-    /* Pages */
-    .page{display:none}.page.active{display:block}
-    .container{max-width:var(--max-w);margin:0 auto;padding:2.5rem 1.5rem 5rem}
+      /* Pages */
+      .page {
+        display: none;
+      }
+      .page.active {
+        display: block;
+      }
+      .container {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 2.5rem 1.5rem 5rem;
+      }
 
-    /* Utils */
-    .sec-head{font-family:var(--serif);font-size:1.5rem;font-weight:500;padding-bottom:.5rem;border-bottom:1px solid var(--border);margin-bottom:1.5rem}
-    .sec-label{font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:2rem 0 .9rem}
+      /* Utils */
+      .sec-head {
+        font-family: var(--serif);
+        font-size: 1.5rem;
+        font-weight: 500;
+        padding-bottom: 0.5rem;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 1.5rem;
+      }
+      .sec-label {
+        font-size: 0.72rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--muted);
+        margin: 2rem 0 0.9rem;
+      }
 
-    /* ─── ABOUT ─────────────────────────────────── */
-    .hero{display:grid;grid-template-columns:var(--sidebar) 1fr;gap:2.5rem;align-items:start}
-    .hero-sidebar{position:sticky;top:62px}
-    .avatar-wrap{width:150px;height:150px;border-radius:50%;overflow:hidden;border:2px solid var(--border2);margin-bottom:1.1rem}
-    .avatar-wrap img{width:100%;height:100%;object-fit:cover}
-    .hero-name{font-family:var(--serif);font-size:1.4rem;font-weight:500;line-height:1.2;margin-bottom:.25rem}
-    .hero-role{font-size:.78rem;color:var(--muted);line-height:1.5;margin-bottom:1rem}
-    .contact-list{list-style:none;display:flex;flex-direction:column;gap:.42rem;margin-bottom:1rem}
-    .contact-list li{display:flex;align-items:center;gap:.42rem;font-size:.77rem;color:var(--muted)}
-    .contact-list ion-icon{font-size:.88rem;flex-shrink:0}
-    .contact-list a{color:var(--muted)}.contact-list a:hover{color:var(--accent)}
-    .social-row{display:flex;flex-wrap:wrap;gap:.38rem;margin-bottom:1.1rem}
-    .s-pill{display:inline-flex;align-items:center;gap:.26rem;font-size:.72rem;font-weight:500;background:var(--accent-lt);color:var(--accent);border-radius:20px;padding:.23rem .58rem;transition:background .15s}
-    .s-pill:hover{background:#c8daeb;text-decoration:none}
-    .s-pill ion-icon{font-size:.83rem}
-    .badge-strip{display:flex;flex-direction:column;gap:.38rem}
-    .bdg{display:flex;align-items:flex-start;gap:.42rem;font-size:.72rem;padding:.38rem .58rem;border-radius:5px;font-weight:500;line-height:1.35}
-    .bdg.gold{background:var(--gold-lt);color:#7d5a0a}
-    .bdg.blue{background:var(--accent-lt);color:var(--accent)}
-    .bdg.green{background:var(--green-lt);color:var(--green)}
-    .hero-body h1{font-family:var(--serif);font-size:2rem;font-weight:500;line-height:1.2;margin-bottom:.15rem}
-    .h-sub{font-size:.82rem;color:var(--muted);margin-bottom:1.3rem}
-    .about-p{font-size:.91rem;line-height:1.75;color:#2c2b28;margin-bottom:.9rem}
-    .about-p strong{color:var(--text)}
-    .itags{display:flex;flex-wrap:wrap;gap:.33rem;margin:1.2rem 0}
-    .itag{font-size:.72rem;font-weight:500;background:var(--tag);color:var(--tag-t);padding:.23rem .62rem;border-radius:4px;border:1px solid var(--border)}
-    .news-box{border:1px solid var(--border);border-radius:7px;background:var(--surface);margin-top:1.5rem;overflow:hidden}
-    .news-head{padding:.52rem .88rem;background:var(--tag);border-bottom:1px solid var(--border);font-size:.7rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
-    .news-list{list-style:none}
-    .news-list li{display:flex;gap:.88rem;align-items:baseline;padding:.58rem .88rem;border-bottom:1px solid var(--border);font-size:.81rem}
-    .news-list li:last-child{border-bottom:none}
-    .ndate{font-size:.71rem;color:var(--muted);white-space:nowrap;min-width:68px;font-weight:500}
+      /* ─── ABOUT ─────────────────────────────────── */
+      .hero {
+        display: grid;
+        grid-template-columns: var(--sidebar) 1fr;
+        gap: 2.5rem;
+        align-items: start;
+      }
+      .hero-sidebar {
+        position: sticky;
+        top: 62px;
+      }
+      .avatar-wrap {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        overflow: hidden;
+        border: 2px solid var(--border2);
+        margin-bottom: 1.1rem;
+      }
+      .avatar-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      .hero-name {
+        font-family: var(--serif);
+        font-size: 1.4rem;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-bottom: 0.25rem;
+      }
+      .hero-role {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.5;
+        margin-bottom: 1rem;
+      }
+      .contact-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.42rem;
+        margin-bottom: 1rem;
+      }
+      .contact-list li {
+        display: flex;
+        align-items: center;
+        gap: 0.42rem;
+        font-size: 0.77rem;
+        color: var(--muted);
+      }
+      .contact-list ion-icon {
+        font-size: 0.88rem;
+        flex-shrink: 0;
+      }
+      .contact-list a {
+        color: var(--muted);
+      }
+      .contact-list a:hover {
+        color: var(--accent);
+      }
+      .social-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.38rem;
+        margin-bottom: 1.1rem;
+      }
+      .s-pill {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.26rem;
+        font-size: 0.72rem;
+        font-weight: 500;
+        background: var(--accent-lt);
+        color: var(--accent);
+        border-radius: 20px;
+        padding: 0.23rem 0.58rem;
+        transition: background 0.15s;
+      }
+      .s-pill:hover {
+        background: #c8daeb;
+        text-decoration: none;
+      }
+      .s-pill ion-icon {
+        font-size: 0.83rem;
+      }
+      .badge-strip {
+        display: flex;
+        flex-direction: column;
+        gap: 0.38rem;
+      }
+      .bdg {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.42rem;
+        font-size: 0.72rem;
+        padding: 0.38rem 0.58rem;
+        border-radius: 5px;
+        font-weight: 500;
+        line-height: 1.35;
+      }
+      .bdg.gold {
+        background: var(--gold-lt);
+        color: #7d5a0a;
+      }
+      .bdg.blue {
+        background: var(--accent-lt);
+        color: var(--accent);
+      }
+      .bdg.green {
+        background: var(--green-lt);
+        color: var(--green);
+      }
+      .hero-body h1 {
+        font-family: var(--serif);
+        font-size: 2rem;
+        font-weight: 500;
+        line-height: 1.2;
+        margin-bottom: 0.15rem;
+      }
+      .h-sub {
+        font-size: 0.82rem;
+        color: var(--muted);
+        margin-bottom: 1.3rem;
+      }
+      .about-p {
+        font-size: 0.91rem;
+        line-height: 1.75;
+        color: #2c2b28;
+        margin-bottom: 0.9rem;
+      }
+      .about-p strong {
+        color: var(--text);
+      }
+      .itags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.33rem;
+        margin: 1.2rem 0;
+      }
+      .itag {
+        font-size: 0.72rem;
+        font-weight: 500;
+        background: var(--tag);
+        color: var(--tag-t);
+        padding: 0.23rem 0.62rem;
+        border-radius: 4px;
+        border: 1px solid var(--border);
+      }
+      .news-box {
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        background: var(--surface);
+        margin-top: 1.5rem;
+        overflow: hidden;
+      }
+      .news-head {
+        padding: 0.52rem 0.88rem;
+        background: var(--tag);
+        border-bottom: 1px solid var(--border);
+        font-size: 0.7rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--muted);
+      }
+      .news-list {
+        list-style: none;
+      }
+      .news-list li {
+        display: flex;
+        gap: 0.88rem;
+        align-items: baseline;
+        padding: 0.58rem 0.88rem;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.81rem;
+      }
+      .news-list li:last-child {
+        border-bottom: none;
+      }
+      .ndate {
+        font-size: 0.71rem;
+        color: var(--muted);
+        white-space: nowrap;
+        min-width: 68px;
+        font-weight: 500;
+      }
 
-    /* ─── PUBLICATIONS ──────────────────────────── */
-    .scholar-btn{display:inline-flex;align-items:center;gap:.43rem;font-size:.8rem;font-weight:500;color:var(--accent);border:1px solid var(--accent);border-radius:5px;padding:.4rem .92rem;margin-bottom:1.75rem;transition:background .15s}
-    .scholar-btn:hover{background:var(--accent-lt);text-decoration:none}
-    .pub-list{list-style:none;display:flex;flex-direction:column;gap:1.2rem}
-    .pub-item{padding:.98rem 1.08rem;background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:0 6px 6px 0;transition:border-left-color .2s}
-    .pub-item:hover{border-left-color:var(--accent)}
-    .pub-item.review{border-left-color:#ccc}
-    .pub-title{font-family:var(--serif);font-size:.97rem;font-weight:500;line-height:1.4;margin-bottom:.22rem}
-    .pub-title a{color:var(--text)}.pub-title a:hover{color:var(--accent);text-decoration:underline}
-    .pub-authors{font-size:.77rem;color:var(--muted);margin-bottom:.22rem}
-    .pub-authors em{color:var(--text);font-style:italic;font-weight:500}
-    .pub-venue{font-size:.77rem;color:var(--muted);font-style:italic;margin-bottom:.52rem}
-    .pub-venue .vn{color:var(--accent);font-weight:500;font-style:normal}
-    .pub-links{display:flex;gap:.38rem;flex-wrap:wrap}
-    .pub-lnk{font-size:.71rem;font-weight:500;padding:.17rem .52rem;border-radius:3px;background:var(--tag);color:var(--tag-t);border:1px solid var(--border);transition:background .15s}
-    .pub-lnk:hover{background:var(--accent-lt);color:var(--accent);text-decoration:none}
-    .pub-lnk.paper{background:var(--accent-lt);color:var(--accent);border-color:#b0cfe0}
-    .ptag{display:inline-block;font-size:.63rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:.1rem .42rem;border-radius:3px;margin-left:.38rem;vertical-align:middle}
-    .ptag.first{background:var(--gold-lt);color:#7d5a0a}
-    .ptag.collab{background:var(--accent-lt);color:var(--accent)}
-    .ptag.conf{background:var(--green-lt);color:var(--green)}
-    .ptag.rev{background:#f0f0f0;color:#999}
+      /* ─── PUBLICATIONS ──────────────────────────── */
+      .scholar-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.43rem;
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: var(--accent);
+        border: 1px solid var(--accent);
+        border-radius: 5px;
+        padding: 0.4rem 0.92rem;
+        margin-bottom: 1.75rem;
+        transition: background 0.15s;
+      }
+      .scholar-btn:hover {
+        background: var(--accent-lt);
+        text-decoration: none;
+      }
+      .pub-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 1.2rem;
+      }
+      .pub-item {
+        padding: 0.98rem 1.08rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-left: 3px solid var(--gold);
+        border-radius: 0 6px 6px 0;
+        transition: border-left-color 0.2s;
+      }
+      .pub-item:hover {
+        border-left-color: var(--accent);
+      }
+      .pub-item.review {
+        border-left-color: #ccc;
+      }
+      .pub-title {
+        font-family: var(--serif);
+        font-size: 0.97rem;
+        font-weight: 500;
+        line-height: 1.4;
+        margin-bottom: 0.22rem;
+      }
+      .pub-title a {
+        color: var(--text);
+      }
+      .pub-title a:hover {
+        color: var(--accent);
+        text-decoration: underline;
+      }
+      .pub-authors {
+        font-size: 0.77rem;
+        color: var(--muted);
+        margin-bottom: 0.22rem;
+      }
+      .pub-authors em {
+        color: var(--text);
+        font-style: italic;
+        font-weight: 500;
+      }
+      .pub-venue {
+        font-size: 0.77rem;
+        color: var(--muted);
+        font-style: italic;
+        margin-bottom: 0.52rem;
+      }
+      .pub-venue .vn {
+        color: var(--accent);
+        font-weight: 500;
+        font-style: normal;
+      }
+      .pub-links {
+        display: flex;
+        gap: 0.38rem;
+        flex-wrap: wrap;
+      }
+      .pub-lnk {
+        font-size: 0.71rem;
+        font-weight: 500;
+        padding: 0.17rem 0.52rem;
+        border-radius: 3px;
+        background: var(--tag);
+        color: var(--tag-t);
+        border: 1px solid var(--border);
+        transition: background 0.15s;
+      }
+      .pub-lnk:hover {
+        background: var(--accent-lt);
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .pub-lnk.paper {
+        background: var(--accent-lt);
+        color: var(--accent);
+        border-color: #b0cfe0;
+      }
+      .ptag {
+        display: inline-block;
+        font-size: 0.63rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        padding: 0.1rem 0.42rem;
+        border-radius: 3px;
+        margin-left: 0.38rem;
+        vertical-align: middle;
+      }
+      .ptag.first {
+        background: var(--gold-lt);
+        color: #7d5a0a;
+      }
+      .ptag.collab {
+        background: var(--accent-lt);
+        color: var(--accent);
+      }
+      .ptag.conf {
+        background: var(--green-lt);
+        color: var(--green);
+      }
+      .ptag.rev {
+        background: #f0f0f0;
+        color: #999;
+      }
 
-    /* ─── RESUME ────────────────────────────────── */
-    .tl{list-style:none;display:flex;flex-direction:column;gap:0}
-    .tl-item{display:grid;grid-template-columns:96px 1fr;gap:0 1.4rem;padding:1.1rem 0;border-bottom:1px solid var(--border)}
-    .tl-item:last-child{border-bottom:none}
-    .tl-yr{font-size:.74rem;color:var(--muted);font-weight:500;padding-top:.1rem;line-height:1.45}
-    .tl-body h4{font-family:var(--serif);font-size:1rem;font-weight:500;margin-bottom:.14rem}
-    .tl-body .org{font-size:.79rem;color:var(--accent);font-weight:500;margin-bottom:.33rem}
-    .tl-body>p{font-size:.8rem;color:var(--muted);line-height:1.6;margin-bottom:.28rem}
-    .tl-body ul{list-style:none;display:flex;flex-direction:column;gap:.28rem;margin-top:.38rem}
-    .tl-body ul li{font-size:.8rem;color:var(--muted);line-height:1.55;padding-left:1rem;position:relative}
-    .tl-body ul li::before{content:'–';position:absolute;left:0;color:var(--border2)}
-    .tl-body ul li strong{color:var(--tag-t)}
-    .tl-tags{display:flex;flex-wrap:wrap;gap:.28rem;margin-top:.52rem}
-    .tl-tag{font-size:.69rem;padding:.15rem .48rem;border-radius:3px;background:var(--tag);color:var(--tag-t);border:1px solid var(--border)}
-    .tl-tag.hl{background:var(--accent-lt);color:var(--accent);border-color:#b5d0e6}
-    .tl-tag.gl{background:var(--gold-lt);color:#7d5a0a;border-color:#e8d18a}
-    .tl-tag.gn{background:var(--green-lt);color:var(--green);border-color:#a5d9be}
-    .thesis-card{margin-top:.78rem;padding:.83rem .98rem;background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:0 6px 6px 0}
-    .th-label{font-size:.67rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);margin-bottom:.28rem}
-    .thesis-card h5{font-family:var(--serif);font-size:.88rem;font-weight:500;line-height:1.5;margin-bottom:.38rem}
-    .thesis-card p{font-size:.78rem;color:var(--muted);line-height:1.6}
-    .thesis-card .sup{font-size:.75rem;color:var(--muted);margin-top:.42rem}
-    .thesis-card .sup a{font-size:.73rem;color:var(--accent)}
-    .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.35rem}
-    .sg h4{font-size:.71rem;font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:.52rem}
-    .stags{display:flex;flex-wrap:wrap;gap:.28rem}
-    .stag{font-size:.73rem;padding:.2rem .52rem;border-radius:4px;background:var(--surface);border:1px solid var(--border);color:var(--tag-t)}
-    .stag.core{border-color:var(--accent);color:var(--accent);background:var(--accent-lt)}
-    .ref-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
-    .ref-card{padding:.83rem .98rem;background:var(--surface);border:1px solid var(--border);border-radius:6px}
-    .ref-card strong{font-family:var(--serif);font-size:.9rem;display:block;margin-bottom:.18rem}
-    .ref-card span{color:var(--muted);font-size:.76rem;display:block;margin-bottom:.1rem}
-    .ref-card a{font-size:.74rem;color:var(--accent)}
+      /* ─── RESUME ────────────────────────────────── */
+      .tl {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .tl-item {
+        display: grid;
+        grid-template-columns: 96px 1fr;
+        gap: 0 1.4rem;
+        padding: 1.1rem 0;
+        border-bottom: 1px solid var(--border);
+      }
+      .tl-item:last-child {
+        border-bottom: none;
+      }
+      .tl-yr {
+        font-size: 0.74rem;
+        color: var(--muted);
+        font-weight: 500;
+        padding-top: 0.1rem;
+        line-height: 1.45;
+      }
+      .tl-body h4 {
+        font-family: var(--serif);
+        font-size: 1rem;
+        font-weight: 500;
+        margin-bottom: 0.14rem;
+      }
+      .tl-body .org {
+        font-size: 0.79rem;
+        color: var(--accent);
+        font-weight: 500;
+        margin-bottom: 0.33rem;
+      }
+      .tl-body > p {
+        font-size: 0.8rem;
+        color: var(--muted);
+        line-height: 1.6;
+        margin-bottom: 0.28rem;
+      }
+      .tl-body ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 0.28rem;
+        margin-top: 0.38rem;
+      }
+      .tl-body ul li {
+        font-size: 0.8rem;
+        color: var(--muted);
+        line-height: 1.55;
+        padding-left: 1rem;
+        position: relative;
+      }
+      .tl-body ul li::before {
+        content: "–";
+        position: absolute;
+        left: 0;
+        color: var(--border2);
+      }
+      .tl-body ul li strong {
+        color: var(--tag-t);
+      }
+      .tl-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.28rem;
+        margin-top: 0.52rem;
+      }
+      .tl-tag {
+        font-size: 0.69rem;
+        padding: 0.15rem 0.48rem;
+        border-radius: 3px;
+        background: var(--tag);
+        color: var(--tag-t);
+        border: 1px solid var(--border);
+      }
+      .tl-tag.hl {
+        background: var(--accent-lt);
+        color: var(--accent);
+        border-color: #b5d0e6;
+      }
+      .tl-tag.gl {
+        background: var(--gold-lt);
+        color: #7d5a0a;
+        border-color: #e8d18a;
+      }
+      .tl-tag.gn {
+        background: var(--green-lt);
+        color: var(--green);
+        border-color: #a5d9be;
+      }
+      .thesis-card {
+        margin-top: 0.78rem;
+        padding: 0.83rem 0.98rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-left: 3px solid var(--accent);
+        border-radius: 0 6px 6px 0;
+      }
+      .th-label {
+        font-size: 0.67rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--accent);
+        margin-bottom: 0.28rem;
+      }
+      .thesis-card h5 {
+        font-family: var(--serif);
+        font-size: 0.88rem;
+        font-weight: 500;
+        line-height: 1.5;
+        margin-bottom: 0.38rem;
+      }
+      .thesis-card p {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+      .thesis-card .sup {
+        font-size: 0.75rem;
+        color: var(--muted);
+        margin-top: 0.42rem;
+      }
+      .thesis-card .sup a {
+        font-size: 0.73rem;
+        color: var(--accent);
+      }
+      .skills-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.35rem;
+      }
+      .sg h4 {
+        font-size: 0.71rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        color: var(--muted);
+        margin-bottom: 0.52rem;
+      }
+      .stags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.28rem;
+      }
+      .stag {
+        font-size: 0.73rem;
+        padding: 0.2rem 0.52rem;
+        border-radius: 4px;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        color: var(--tag-t);
+      }
+      .stag.core {
+        border-color: var(--accent);
+        color: var(--accent);
+        background: var(--accent-lt);
+      }
+      .ref-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.85rem;
+      }
+      .ref-card {
+        padding: 0.83rem 0.98rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 6px;
+      }
+      .ref-card strong {
+        font-family: var(--serif);
+        font-size: 0.9rem;
+        display: block;
+        margin-bottom: 0.18rem;
+      }
+      .ref-card span {
+        color: var(--muted);
+        font-size: 0.76rem;
+        display: block;
+        margin-bottom: 0.1rem;
+      }
+      .ref-card a {
+        font-size: 0.74rem;
+        color: var(--accent);
+      }
 
-    /* ─── PROJECTS ──────────────────────────────── */
-    .proj-filters{display:flex;gap:.33rem;flex-wrap:wrap;margin-bottom:1.35rem}
-    .filt{font-size:.75rem;font-weight:500;padding:.26rem .68rem;border:1px solid var(--border);border-radius:20px;background:var(--surface);color:var(--muted);cursor:pointer;transition:all .15s}
-    .filt.active,.filt:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
-    .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:.88rem}
-    .proj-card{background:var(--surface);border:1px solid var(--border);border-radius:7px;overflow:hidden;transition:box-shadow .2s}
-    .proj-card:hover{box-shadow:0 4px 18px rgba(0,0,0,.07)}
-    .proj-card.hidden{display:none}
-    .proj-img{width:100%;height:128px;object-fit:cover}
-    .proj-placeholder{width:100%;height:128px;display:flex;align-items:center;justify-content:center;font-size:1.9rem;background:linear-gradient(135deg,var(--accent-lt),var(--tag))}
-    .proj-body{padding:.83rem}
-    .proj-cat{font-size:.67rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.22rem}
-    .proj-title{font-family:var(--serif);font-size:.92rem;font-weight:500;margin-bottom:.32rem;line-height:1.35}
-    .proj-desc{font-size:.76rem;color:var(--muted);line-height:1.55;margin-bottom:.58rem}
-    .proj-links{display:flex;gap:.33rem;flex-wrap:wrap}
-    .plnk{font-size:.7rem;font-weight:500;padding:.17rem .5rem;border-radius:4px;background:var(--tag);color:var(--tag-t);border:1px solid var(--border);transition:background .15s}
-    .plnk:hover{background:var(--accent-lt);color:var(--accent);text-decoration:none}
-    .plnk.demo{background:var(--accent);color:#fff;border-color:var(--accent)}
-    .plnk.demo:hover{background:#153f63}
+      /* ─── PROJECTS ──────────────────────────────── */
+      .proj-filters {
+        display: flex;
+        gap: 0.33rem;
+        flex-wrap: wrap;
+        margin-bottom: 1.35rem;
+      }
+      .filt {
+        font-size: 0.75rem;
+        font-weight: 500;
+        padding: 0.26rem 0.68rem;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        background: var(--surface);
+        color: var(--muted);
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+      .filt.active,
+      .filt:hover {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+      .proj-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.88rem;
+      }
+      .proj-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        overflow: hidden;
+        transition: box-shadow 0.2s;
+      }
+      .proj-card:hover {
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+      }
+      .proj-card.hidden {
+        display: none;
+      }
+      .proj-img {
+        width: 100%;
+        height: 128px;
+        object-fit: cover;
+      }
+      .proj-placeholder {
+        width: 100%;
+        height: 128px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.9rem;
+        background: linear-gradient(135deg, var(--accent-lt), var(--tag));
+      }
+      .proj-body {
+        padding: 0.83rem;
+      }
+      .proj-cat {
+        font-size: 0.67rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-bottom: 0.22rem;
+      }
+      .proj-title {
+        font-family: var(--serif);
+        font-size: 0.92rem;
+        font-weight: 500;
+        margin-bottom: 0.32rem;
+        line-height: 1.35;
+      }
+      .proj-desc {
+        font-size: 0.76rem;
+        color: var(--muted);
+        line-height: 1.55;
+        margin-bottom: 0.58rem;
+      }
+      .proj-links {
+        display: flex;
+        gap: 0.33rem;
+        flex-wrap: wrap;
+      }
+      .plnk {
+        font-size: 0.7rem;
+        font-weight: 500;
+        padding: 0.17rem 0.5rem;
+        border-radius: 4px;
+        background: var(--tag);
+        color: var(--tag-t);
+        border: 1px solid var(--border);
+        transition: background 0.15s;
+      }
+      .plnk:hover {
+        background: var(--accent-lt);
+        color: var(--accent);
+        text-decoration: none;
+      }
+      .plnk.demo {
+        background: var(--accent);
+        color: #fff;
+        border-color: var(--accent);
+      }
+      .plnk.demo:hover {
+        background: #153f63;
+      }
 
-    /* ─── ACHIEVEMENTS ──────────────────────────── */
-    .ntnu-block{background:linear-gradient(135deg,#1a4f7a 0%,#2e7db5 100%);color:#fff;border-radius:8px;padding:1.5rem;margin-bottom:2rem}
-    .ntnu-block h3{font-family:var(--serif);font-size:1.15rem;font-weight:500;margin-bottom:.48rem}
-    .ntnu-block p{font-size:.83rem;line-height:1.65;opacity:.93;margin-bottom:.45rem}
-    .ntnu-links{display:flex;gap:.48rem;flex-wrap:wrap;margin-top:.72rem}
-    .ntnu-link{font-size:.75rem;font-weight:500;background:rgba(255,255,255,.92);color:var(--accent);padding:.26rem .68rem;border-radius:4px;transition:background .15s}
-    .ntnu-link:hover{background:#fff;text-decoration:none}
-    .ach-grid{display:grid;grid-template-columns:1fr 1fr;gap:.83rem}
-    .ach-card{padding:.98rem 1.08rem;border-radius:7px;border:1px solid var(--border);background:var(--surface)}
-    .ach-card.gold{border-left:3px solid var(--gold)}
-    .ach-card.blue{border-left:3px solid var(--accent)}
-    .ach-card.green{border-left:3px solid var(--green)}
-    .ach-icon{font-size:1.45rem;margin-bottom:.38rem}
-    .ach-title{font-family:var(--serif);font-size:.93rem;font-weight:500;margin-bottom:.18rem}
-    .ach-desc{font-size:.78rem;color:var(--muted);line-height:1.55}
-    .ach-desc a{font-size:.74rem}
+      /* ─── ACHIEVEMENTS ──────────────────────────── */
+      .ntnu-block {
+        background: linear-gradient(135deg, #1a4f7a 0%, #2e7db5 100%);
+        color: #fff;
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin-bottom: 2rem;
+      }
+      .ntnu-block h3 {
+        font-family: var(--serif);
+        font-size: 1.15rem;
+        font-weight: 500;
+        margin-bottom: 0.48rem;
+      }
+      .ntnu-block p {
+        font-size: 0.83rem;
+        line-height: 1.65;
+        opacity: 0.93;
+        margin-bottom: 0.45rem;
+      }
+      .ntnu-links {
+        display: flex;
+        gap: 0.48rem;
+        flex-wrap: wrap;
+        margin-top: 0.72rem;
+      }
+      .ntnu-link {
+        font-size: 0.75rem;
+        font-weight: 500;
+        background: rgba(255, 255, 255, 0.92);
+        color: var(--accent);
+        padding: 0.26rem 0.68rem;
+        border-radius: 4px;
+        transition: background 0.15s;
+      }
+      .ntnu-link:hover {
+        background: #fff;
+        text-decoration: none;
+      }
+      .ach-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.83rem;
+      }
+      .ach-card {
+        padding: 0.98rem 1.08rem;
+        border-radius: 7px;
+        border: 1px solid var(--border);
+        background: var(--surface);
+      }
+      .ach-card.gold {
+        border-left: 3px solid var(--gold);
+      }
+      .ach-card.blue {
+        border-left: 3px solid var(--accent);
+      }
+      .ach-card.green {
+        border-left: 3px solid var(--green);
+      }
+      .ach-icon {
+        font-size: 1.45rem;
+        margin-bottom: 0.38rem;
+      }
+      .ach-title {
+        font-family: var(--serif);
+        font-size: 0.93rem;
+        font-weight: 500;
+        margin-bottom: 0.18rem;
+      }
+      .ach-desc {
+        font-size: 0.78rem;
+        color: var(--muted);
+        line-height: 1.55;
+      }
+      .ach-desc a {
+        font-size: 0.74rem;
+      }
 
-    /* ─── CERTIFICATES ──────────────────────────── */
-    .cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:.83rem}
-    .cert-card{background:var(--surface);border:1px solid var(--border);border-radius:7px;overflow:hidden;transition:box-shadow .2s;text-decoration:none;color:var(--text);display:flex;flex-direction:column}
-    .cert-card:hover{box-shadow:0 3px 14px rgba(0,0,0,.07);text-decoration:none}
-    .cert-img{width:100%;height:108px;object-fit:cover;background:var(--tag)}
-    .cert-body{padding:.68rem .83rem;flex:1}
-    .cert-cat{font-size:.66rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.18rem}
-    .cert-title{font-size:.83rem;font-weight:500;line-height:1.35;margin-bottom:.22rem}
-    .cert-meta{font-size:.73rem;color:var(--light)}
+      /* ─── CERTIFICATES ──────────────────────────── */
+      .cert-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 0.83rem;
+      }
+      .cert-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 7px;
+        overflow: hidden;
+        transition: box-shadow 0.2s;
+        text-decoration: none;
+        color: var(--text);
+        display: flex;
+        flex-direction: column;
+      }
+      .cert-card:hover {
+        box-shadow: 0 3px 14px rgba(0, 0, 0, 0.07);
+        text-decoration: none;
+      }
+      .cert-img {
+        width: 100%;
+        height: 108px;
+        object-fit: cover;
+        background: var(--tag);
+      }
+      .cert-body {
+        padding: 0.68rem 0.83rem;
+        flex: 1;
+      }
+      .cert-cat {
+        font-size: 0.66rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--muted);
+        margin-bottom: 0.18rem;
+      }
+      .cert-title {
+        font-size: 0.83rem;
+        font-weight: 500;
+        line-height: 1.35;
+        margin-bottom: 0.22rem;
+      }
+      .cert-meta {
+        font-size: 0.73rem;
+        color: var(--light);
+      }
 
-    /* Footer */
-    footer{border-top:1px solid var(--border);padding:1.2rem 1.5rem;text-align:center;font-size:.75rem;color:var(--muted)}
+      /* Footer */
+      footer {
+        border-top: 1px solid var(--border);
+        padding: 1.2rem 1.5rem;
+        text-align: center;
+        font-size: 0.75rem;
+        color: var(--muted);
+      }
 
-    /* Mobile */
-    @media(max-width:680px){
-      .hero{grid-template-columns:1fr}
-      .hero-sidebar{position:static;display:flex;flex-direction:column;align-items:center;text-align:center}
-      .social-row{justify-content:center}.badge-strip{align-items:center}
-      .skills-grid,.ref-grid,.proj-grid,.ach-grid,.cert-grid{grid-template-columns:1fr}
-      .tl-item{grid-template-columns:68px 1fr;gap:0 .88rem}
-      .topnav-name{display:none}
-    }
-    @media(max-width:420px){
-      .container{padding:1.5rem 1rem 4rem}
-      .topnav-links button{padding:.25rem .38rem;font-size:.73rem}
-    }
-  </style>
-</head>
-<body>
+      /* Mobile */
+      @media (max-width: 680px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+        .hero-sidebar {
+          position: static;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          text-align: center;
+        }
+        .social-row {
+          justify-content: center;
+        }
+        .badge-strip {
+          align-items: center;
+        }
+        .skills-grid,
+        .ref-grid,
+        .proj-grid,
+        .ach-grid,
+        .cert-grid {
+          grid-template-columns: 1fr;
+        }
+        .tl-item {
+          grid-template-columns: 68px 1fr;
+          gap: 0 0.88rem;
+        }
+        .topnav-name {
+          display: none;
+        }
+      }
+      @media (max-width: 420px) {
+        .container {
+          padding: 1.5rem 1rem 4rem;
+        }
+        .topnav-links button {
+          padding: 0.25rem 0.38rem;
+          font-size: 0.73rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ── Top Nav ──────────────────────────────────────────── -->
+    <nav class="topnav">
+      <div class="topnav-inner">
+        <span class="topnav-name">Abdul Manaf</span>
+        <ul class="topnav-links">
+          <li>
+            <button class="active" onclick="showPage('about', this)">
+              About
+            </button>
+          </li>
+          <li>
+            <button onclick="showPage('publications', this)">
+              Publications
+            </button>
+          </li>
+          <li><button onclick="showPage('resume', this)">Resume</button></li>
+          <li>
+            <button onclick="showPage('projects', this)">Projects</button>
+          </li>
+          <li>
+            <button onclick="showPage('achievements', this)">
+              Achievements
+            </button>
+          </li>
+          <li>
+            <button onclick="showPage('certificates', this)">
+              Certificates
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
 
-<!-- ── Top Nav ──────────────────────────────────────────── -->
-<nav class="topnav">
-  <div class="topnav-inner">
-    <span class="topnav-name">Abdul Manaf</span>
-    <ul class="topnav-links">
-      <li><button class="active" onclick="showPage('about',this)">About</button></li>
-      <li><button onclick="showPage('publications',this)">Publications</button></li>
-      <li><button onclick="showPage('resume',this)">Resume</button></li>
-      <li><button onclick="showPage('projects',this)">Projects</button></li>
-      <li><button onclick="showPage('achievements',this)">Achievements</button></li>
-      <li><button onclick="showPage('certificates',this)">Certificates</button></li>
-    </ul>
-  </div>
-</nav>
+    <!-- ═══════════ ABOUT ════════════════════════════════════ -->
+    <div class="page active" id="page-about">
+      <div class="container">
+        <div class="hero">
+          <aside class="hero-sidebar">
+            <div class="avatar-wrap">
+              <img src="./assets/images/DP.jpeg" alt="Abdul Manaf" />
+            </div>
+            <div class="hero-name">Abdul Manaf</div>
+            <div class="hero-role">
+              AI Researcher · Computer Vision<br />PhD Applicant · Gjøvik,
+              Norway
+            </div>
+            <ul class="contact-list">
+              <li>
+                <ion-icon name="globe-outline"></ion-icon
+                ><a href="https://abdulmanaf.me" target="_blank"
+                  >abdulmanaf.me</a
+                >
+              </li>
+              <li>
+                <ion-icon name="mail-outline"></ion-icon
+                ><a href="mailto:abdulmanafsahito@gmail.com"
+                  >abdulmanafsahito@gmail.com</a
+                >
+              </li>
+              <li>
+                <ion-icon name="phone-portrait-outline"></ion-icon
+                ><span>+47 465 89 149</span>
+              </li>
+              <li>
+                <ion-icon name="location-outline"></ion-icon
+                ><span>Gjøvik, Norway</span>
+              </li>
+              <li>
+                <ion-icon name="school-outline"></ion-icon
+                ><a
+                  href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en"
+                  target="_blank"
+                  >Google Scholar</a
+                >
+              </li>
+            </ul>
+            <div class="social-row">
+              <a
+                href="https://www.linkedin.com/in/AbdulManafSahito/"
+                target="_blank"
+                class="s-pill"
+                ><ion-icon name="logo-linkedin"></ion-icon>LinkedIn</a
+              >
+              <a
+                href="https://github.com/abdulmanafsahito"
+                target="_blank"
+                class="s-pill"
+                ><ion-icon name="logo-github"></ion-icon>GitHub</a
+              >
+              <a
+                href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en"
+                target="_blank"
+                class="s-pill"
+                ><ion-icon name="school-outline"></ion-icon>Scholar</a
+              >
+              <a
+                href="https://leetcode.com/u/AbdulManaf/"
+                target="_blank"
+                class="s-pill"
+                ><ion-icon name="bar-chart-outline"></ion-icon>LeetCode</a
+              >
+              <a
+                href="https://www.hackerrank.com/profile/Ethan_Hunt12"
+                target="_blank"
+                class="s-pill"
+                ><ion-icon name="terminal-outline"></ion-icon>HackerRank</a
+              >
+            </div>
+            <div class="badge-strip">
+              <div class="bdg gold">🏆 #1 MS CS Batch · IBA Sukkur</div>
+              <div class="bdg blue">🇳🇴 NTNU NORPART-CONNECT Fellow</div>
+              <div class="bdg green">🎓 MS Defended · Feb 2026</div>
+            </div>
+          </aside>
 
-
-<!-- ═══════════ ABOUT ════════════════════════════════════ -->
-<div class="page active" id="page-about"><div class="container">
-<div class="hero">
-  <aside class="hero-sidebar">
-    <div class="avatar-wrap"><img src="./assets/images/DP.jpeg" alt="Abdul Manaf" /></div>
-    <div class="hero-name">Abdul Manaf</div>
-    <div class="hero-role">AI Researcher · Computer Vision<br>PhD Applicant · Gjøvik, Norway</div>
-    <ul class="contact-list">
-      <li><ion-icon name="globe-outline"></ion-icon><a href="https://abdulmanaf.me" target="_blank">abdulmanaf.me</a></li>
-      <li><ion-icon name="mail-outline"></ion-icon><a href="mailto:abdulmanafsahito@gmail.com">abdulmanafsahito@gmail.com</a></li>
-      <li><ion-icon name="phone-portrait-outline"></ion-icon><span>+47 465 89 149</span></li>
-      <li><ion-icon name="location-outline"></ion-icon><span>Gjøvik, Norway</span></li>
-      <li><ion-icon name="school-outline"></ion-icon><a href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en" target="_blank">Google Scholar</a></li>
-    </ul>
-    <div class="social-row">
-      <a href="https://www.linkedin.com/in/AbdulManafSahito/" target="_blank" class="s-pill"><ion-icon name="logo-linkedin"></ion-icon>LinkedIn</a>
-      <a href="https://github.com/abdulmanafsahito" target="_blank" class="s-pill"><ion-icon name="logo-github"></ion-icon>GitHub</a>
-      <a href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en" target="_blank" class="s-pill"><ion-icon name="school-outline"></ion-icon>Scholar</a>
-      <a href="https://leetcode.com/u/AbdulManaf/" target="_blank" class="s-pill"><ion-icon name="bar-chart-outline"></ion-icon>LeetCode</a>
-      <a href="https://www.hackerrank.com/profile/Ethan_Hunt12" target="_blank" class="s-pill"><ion-icon name="terminal-outline"></ion-icon>HackerRank</a>
-    </div>
-    <div class="badge-strip">
-      <div class="bdg gold">🏆 #1 MS CS Batch · IBA Sukkur</div>
-      <div class="bdg blue">🇳🇴 NTNU NORPART-CONNECT Fellow</div>
-      <div class="bdg green">🎓 MS Defended · Feb 2026</div>
-    </div>
-  </aside>
-
-  <div class="hero-body">
-    <h1>Abdul Manaf</h1>
-    <div class="h-sub">AI Researcher &amp; Engineer &nbsp;·&nbsp; PhD Applicant &nbsp;·&nbsp; Gjøvik, Norway</div>
-    <p class="about-p">I'm an AI researcher and engineer specializing in <strong>computer vision, medical imaging</strong>, and <strong>Vision-Language Models (VLMs)</strong>. I recently completed my <strong>MS in Computer Science</strong> at Sukkur IBA University (GPA 3.43/4.00), where I ranked <strong>#1 in my MS cohort</strong> and was awarded the <strong>PM's Youth Laptop Scheme 2025</strong>.</p>
-    <p class="about-p">My MS thesis developed a <strong>ROI-guided multimodal framework</strong> for automated lesion description generation, benchmarking MedFlamingo, MedLLaVA, MedGemma, and Qwen2-VL across fine-tuning strategies. I completed a <strong>fully-funded 6-month research exchange at NTNU, Norway</strong> (Jan–May 2025) under the NORPART-CONNECT project with the ISA Research Group under Dr. Ali Shariq Imran — co-authoring an IEEE paper on Swin-B Transformer CXR classification and developing <strong>EduRAG</strong>, a RAG chatbot under review at <em>Discover Artificial Intelligence</em> (Springer).</p>
-    <p class="about-p">I am actively seeking <strong>PhD positions</strong> in AI, computer vision, or multimodal learning across Europe and beyond. If you're a researcher or supervisor in these areas, I'd love to connect.</p>
-    <div class="itags">
-      <span class="itag">Computer Vision</span><span class="itag">Medical Imaging</span><span class="itag">Vision-Language Models</span>
-      <span class="itag">Multimodal Learning</span><span class="itag">RAG Systems</span><span class="itag">Explainable AI</span>
-      <span class="itag">Semantic Segmentation</span><span class="itag">Object Detection</span><span class="itag">LLM Benchmarking</span>
-    </div>
-    <div class="news-box">
-      <div class="news-head">Recent News</div>
-      <ul class="news-list">
-        <li><span class="ndate">Mar 2026</span><span>Working on multilingual LLM benchmark — 5 LLMs across 36 languages with hierarchical language-family analysis.</span></li>
-        <li><span class="ndate">Feb 2026</span><span>Successfully defended MS thesis on ROI-guided multimodal medical VLMs. 🎓</span></li>
-        <li><span class="ndate">Feb 2026</span><span>Swin-B Transformer chest X-ray classification paper accepted in <em>IEEE</em> (NTNU collaboration). AUC 0.83.</span></li>
-        <li><span class="ndate">2025</span><span>Selected as <strong>#1 MS CS graduate</strong> for PM's Youth Laptop Scheme 2025.</span></li>
-        <li><span class="ndate">Jan–May 2025</span><span>Completed 6-month NORPART-CONNECT research fellowship at <strong>NTNU, Gjøvik, Norway</strong>.</span></li>
-        <li><span class="ndate">2025</span><span>EduRAG submitted to <em>Discover Artificial Intelligence</em> (Springer) — under review. GPT-RAG: 0.98 answer relevancy.</span></li>
-        <li><span class="ndate">2025</span><span>IEEE Access paper published — aerial flood classification using deep learning &amp; XAI, 98% accuracy.</span></li>
-      </ul>
-    </div>
-  </div>
-</div>
-</div></div>
-
-
-<!-- ═══════════ PUBLICATIONS ═════════════════════════════ -->
-<div class="page" id="page-publications"><div class="container">
-  <h2 class="sec-head">Publications</h2>
-  <a href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en" target="_blank" class="scholar-btn"><ion-icon name="school-outline"></ion-icon> View full profile on Google Scholar</a>
-
-  <div class="sec-label">Journal Articles</div>
-  <ul class="pub-list">
-    <li class="pub-item">
-      <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11357941/" target="_blank">Exploring the Impact of Self-Supervised Learning and Swin-B Transformer on Saliency Maps and Performance in Multi-Label Chest X-Ray Classification</a><span class="ptag collab">NTNU Collab</span></div>
-      <div class="pub-authors">Ahmed, A., Imran, A.S., <em>Manaf, A.</em>, Kastrati, Z., &amp; Daudpota, S.M.</div>
-      <div class="pub-venue">Published in <span class="vn">IEEE</span>, 2025 &nbsp;·&nbsp; AUC 0.83 · IoU 0.16 &nbsp;·&nbsp; ISA Research Group, NTNU</div>
-      <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11357941/" target="_blank" class="pub-lnk paper">Paper</a><a href="https://github.com/abdulmanafsahito/Chest-Xray" target="_blank" class="pub-lnk">Code</a></div>
-    </li>
-    <li class="pub-item">
-      <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/10891453" target="_blank">Aerial Image Classification in Post-Flood Scenarios Using Robust Deep Learning and Explainable Artificial Intelligence</a><span class="ptag first">First Author</span></div>
-      <div class="pub-authors"><em>Manaf, A.</em>, Mughal, N., Talpur, K.R., Talpur, B.A., Mujtaba, G., &amp; Talpur, S.R.</div>
-      <div class="pub-venue">Published in <span class="vn">IEEE Access</span>, 2025, vol. 13, pp. 35973–35984 &nbsp;·&nbsp; 98% accuracy · 92% F1-score</div>
-      <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/10891453" target="_blank" class="pub-lnk paper">Paper</a><a href="https://abdulmanaf.me/Post-Flood-Disaster-Management/Classification/" target="_blank" class="pub-lnk">Project Page</a><a href="https://github.com/AbdulManafSahito/Post-Flood-Disaster-Management" target="_blank" class="pub-lnk">Code</a></div>
-    </li>
-    <li class="pub-item">
-      <div class="pub-title"><a href="https://doi.org/10.1016/j.bspc.2024.106144" target="_blank">Enhancing Wrist Abnormality Detection with YOLO: Analysis of State-of-the-Art Single-Stage Detection Models</a><span class="ptag collab">Co-Author</span></div>
-      <div class="pub-authors">Ahmed, A., Imran, A.S., <em>Manaf, A.</em>, Kastrati, Z., &amp; Daudpota, S.M.</div>
-      <div class="pub-venue">Published in <span class="vn">Biomedical Signal Processing and Control (Elsevier)</span>, 2024, vol. 93, 106144 &nbsp;·&nbsp; mAP 0.95 · Sensitivity 0.92</div>
-      <div class="pub-links"><a href="https://doi.org/10.1016/j.bspc.2024.106144" target="_blank" class="pub-lnk paper">Paper</a><a href="https://huggingface.co/spaces/AbdulManafSahito/wrist-anomaly-detection" target="_blank" class="pub-lnk">Demo</a></div>
-    </li>
-    <li class="pub-item">
-      <div class="pub-title"><a href="https://dl.acm.org/doi/10.1145/3748493" target="_blank">Fake Reviews Detection on E-Commerce Websites Using Novel User Behavioral Features: An Experimental Study</a></div>
-      <div class="pub-authors">Mughal, N., Mujtaba, G., Mughal, M.H., <em>Manaf, A.</em>, &amp; Kamangar, Z.</div>
-      <div class="pub-venue">Published in <span class="vn">ACM Transactions on Asian and Low-Resource Language Information Processing</span>, 2025</div>
-      <div class="pub-links"><a href="https://dl.acm.org/doi/10.1145/3748493" target="_blank" class="pub-lnk paper">Paper</a><a href="https://github.com/AbdulManafSahito/Roman-Urdu-fake-review-detection" target="_blank" class="pub-lnk">Code</a></div>
-    </li>
-  </ul>
-
-  <div class="sec-label">Conference Papers</div>
-  <ul class="pub-list">
-    <li class="pub-item">
-      <div class="pub-title"><a href="https://doi.org/10.1109/fit63703.2024.10838409" target="_blank">Small Data, Big Impact: A Multi-Locale Bone Fracture Detection on an Extremely Limited Dataset via Crack-Informed YOLOv9 Variants</a><span class="ptag conf">Conference</span></div>
-      <div class="pub-authors">Ahmed, A., <em>Manaf, A.</em>, Imran, A.S., Kastrati, Z., &amp; Daudpota, S.M.</div>
-      <div class="pub-venue">Published in <span class="vn">2024 International Conference on Frontiers of Information Technology (FIT)</span>, pp. 1–6</div>
-      <div class="pub-links"><a href="https://doi.org/10.1109/fit63703.2024.10838409" target="_blank" class="pub-lnk paper">Paper</a></div>
-    </li>
-  </ul>
-
-  <div class="sec-label">Under Review / In Progress</div>
-  <ul class="pub-list">
-    <li class="pub-item review">
-      <div class="pub-title">EduRAG: An LLM-Powered Retrieval-Augmented Framework for Educational Applications<span class="ptag rev">Under Review</span></div>
-      <div class="pub-authors"><em>Manaf, A.</em>, et al. &nbsp;·&nbsp; GPT-RAG: 0.98 answer relevancy · Mistral-RAG: 0.65–0.88 context precision</div>
-      <div class="pub-venue">Submitted to <span class="vn">Discover Artificial Intelligence</span> (Springer)</div>
-      <div class="pub-links"><a href="https://edurag-chatbot.vercel.app" target="_blank" class="pub-lnk">Live Demo</a></div>
-    </li>
-    <li class="pub-item review">
-      <div class="pub-title">Multilingual LLM Benchmark: Evaluating 5 LLMs Across 36 Languages with Hierarchical Language-Family Analysis<span class="ptag rev">In Progress</span></div>
-      <div class="pub-authors"><em>Manaf, A.</em>, et al.</div>
-      <div class="pub-venue">Manuscript in preparation, 2026</div>
-    </li>
-  </ul>
-</div></div>
-
-
-<!-- ═══════════ RESUME ════════════════════════════════════ -->
-<div class="page" id="page-resume"><div class="container">
-  <h2 class="sec-head">Resume</h2>
-
-  <div class="sec-label">Education</div>
-  <ul class="tl">
-    <li class="tl-item">
-      <div class="tl-yr">Jan 2024 –<br>Dec 2025</div>
-      <div class="tl-body">
-        <h4>Master of Science in Computer Science</h4>
-        <div class="org">Sukkur IBA University, Pakistan</div>
-        <p>GPA: 3.43 / 4.00 &nbsp;·&nbsp; Defended: February 2026</p>
-        <div class="tl-tags">
-          <span class="tl-tag gl">🏆 Ranked #1 in MS Cohort</span>
-          <span class="tl-tag gl">PM's Youth Laptop Scheme 2025</span>
-          <span class="tl-tag hl">NORPART-CONNECT Fellow — NTNU</span>
+          <div class="hero-body">
+            <h1>Abdul Manaf</h1>
+            <div class="h-sub">
+              AI Researcher &amp; Engineer &nbsp;·&nbsp; PhD Applicant
+              &nbsp;·&nbsp; Gjøvik, Norway
+            </div>
+            <p class="about-p">
+              I'm an AI researcher and engineer specializing in
+              <strong>computer vision, medical imaging</strong>, and
+              <strong>Vision-Language Models (VLMs)</strong>. I recently
+              completed my <strong>MS in Computer Science</strong> at Sukkur IBA
+              University (GPA 3.43/4.00), where I ranked
+              <strong>#1 in my MS cohort</strong> and was awarded the
+              <strong>PM's Youth Laptop Scheme 2025</strong>.
+            </p>
+            <p class="about-p">
+              My MS thesis developed a
+              <strong>ROI-guided multimodal framework</strong> for automated
+              lesion description generation, benchmarking MedFlamingo, MedLLaVA,
+              MedGemma, and Qwen2-VL across fine-tuning strategies. I completed
+              a
+              <strong
+                >fully-funded 6-month research exchange at NTNU, Norway</strong
+              >
+              (Jan–May 2025) under the NORPART-CONNECT project with the ISA
+              Research Group under Dr. Ali Shariq Imran — co-authoring an IEEE
+              paper on Swin-B Transformer CXR classification and developing
+              <strong>EduRAG</strong>, a RAG chatbot under review at
+              <em>Discover Artificial Intelligence</em> (Springer).
+            </p>
+            <p class="about-p">
+              I am actively seeking <strong>PhD positions</strong> in AI,
+              computer vision, or multimodal learning across Europe and beyond.
+              If you're a researcher or supervisor in these areas, I'd love to
+              connect.
+            </p>
+            <div class="itags">
+              <span class="itag">Computer Vision</span
+              ><span class="itag">Medical Imaging</span
+              ><span class="itag">Vision-Language Models</span>
+              <span class="itag">Multimodal Learning</span
+              ><span class="itag">RAG Systems</span
+              ><span class="itag">Explainable AI</span>
+              <span class="itag">Semantic Segmentation</span
+              ><span class="itag">Object Detection</span
+              ><span class="itag">LLM Benchmarking</span>
+            </div>
+            <div class="news-box">
+              <div class="news-head">Recent News</div>
+              <ul class="news-list">
+                <li>
+                  <span class="ndate">Mar 2026</span
+                  ><span
+                    >Working on multilingual LLM benchmark — 5 LLMs across 36
+                    languages with hierarchical language-family analysis.</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">Feb 2026</span
+                  ><span
+                    >Successfully defended MS thesis on ROI-guided multimodal
+                    medical VLMs. 🎓</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">Feb 2026</span
+                  ><span
+                    >Swin-B Transformer chest X-ray classification paper
+                    accepted in <em>IEEE</em> (NTNU collaboration). AUC
+                    0.83.</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">2025</span
+                  ><span
+                    >Selected as <strong>#1 MS CS graduate</strong> for PM's
+                    Youth Laptop Scheme 2025.</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">Jan–May 2025</span
+                  ><span
+                    >Completed 6-month NORPART-CONNECT research fellowship at
+                    <strong>NTNU, Gjøvik, Norway</strong>.</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">2025</span
+                  ><span
+                    >EduRAG submitted to
+                    <em>Discover Artificial Intelligence</em> (Springer) — under
+                    review. GPT-RAG: 0.98 answer relevancy.</span
+                  >
+                </li>
+                <li>
+                  <span class="ndate">2025</span
+                  ><span
+                    >IEEE Access paper published — aerial flood classification
+                    using deep learning &amp; XAI, 98% accuracy.</span
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="thesis-card">
-          <div class="th-label">Master's Thesis</div>
-          <h5>"A Multimodal Framework for Generating Lesion Descriptions from ROI-Guided Medical Images Using Vision-Language Models"</h5>
-          <p>ROI-guided multimodal pipeline comparing MedFlamingo, MedLLaVA, MedGemma, and Qwen2-VL across full fine-tuning, LoRA, and zero-shot strategies on MedTrinity-25M (RAGAS metrics). Uncovered architecture-dependent ROI effects and a semantic similarity–factual correctness gap in medical AI.</p>
-          <div class="sup">Supervisor: Dr. Ghulam Mujtaba Shaikh &nbsp;·&nbsp; Co-Supervisor: Dr. Sher Muhammad Daudpota &nbsp;·&nbsp; <a href="https://github.com/abdulmanafsahito/Thesis-Work" target="_blank">Code ↗</a></div>
+      </div>
+    </div>
+
+    <!-- ═══════════ PUBLICATIONS ═════════════════════════════ -->
+    <div class="page" id="page-publications">
+      <div class="container">
+        <h2 class="sec-head">Publications</h2>
+        <a
+          href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en"
+          target="_blank"
+          class="scholar-btn"
+          ><ion-icon name="school-outline"></ion-icon> View full profile on
+          Google Scholar</a
+        >
+
+        <div class="sec-label">Journal Articles</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">
+              <a
+                href="https://ieeexplore.ieee.org/document/11357941/"
+                target="_blank"
+                >Exploring the Impact of Self-Supervised Learning and Swin-B
+                Transformer on Saliency Maps and Performance in Multi-Label
+                Chest X-Ray Classification</a
+              ><span class="ptag collab">NTNU Collab</span>
+            </div>
+            <div class="pub-authors">
+              Ahmed, A., Imran, A.S., <em>Manaf, A.</em>, Kastrati, Z., &amp;
+              Daudpota, S.M.
+            </div>
+            <div class="pub-venue">
+              Published in <span class="vn">IEEE</span>, 2025 &nbsp;·&nbsp; AUC
+              0.83 · IoU 0.16 &nbsp;·&nbsp; ISA Research Group, NTNU
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://ieeexplore.ieee.org/document/11357941/"
+                target="_blank"
+                class="pub-lnk paper"
+                >Paper</a
+              ><a
+                href="https://github.com/abdulmanafsahito/Chest-Xray"
+                target="_blank"
+                class="pub-lnk"
+                >Code</a
+              >
+            </div>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">
+              <a
+                href="https://ieeexplore.ieee.org/document/10891453"
+                target="_blank"
+                >Aerial Image Classification in Post-Flood Scenarios Using
+                Robust Deep Learning and Explainable Artificial Intelligence</a
+              ><span class="ptag first">First Author</span>
+            </div>
+            <div class="pub-authors">
+              <em>Manaf, A.</em>, Mughal, N., Talpur, K.R., Talpur, B.A.,
+              Mujtaba, G., &amp; Talpur, S.R.
+            </div>
+            <div class="pub-venue">
+              Published in <span class="vn">IEEE Access</span>, 2025, vol. 13,
+              pp. 35973–35984 &nbsp;·&nbsp; 98% accuracy · 92% F1-score
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://ieeexplore.ieee.org/document/10891453"
+                target="_blank"
+                class="pub-lnk paper"
+                >Paper</a
+              ><a
+                href="https://abdulmanaf.me/Post-Flood-Disaster-Management/Classification/"
+                target="_blank"
+                class="pub-lnk"
+                >Project Page</a
+              ><a
+                href="https://github.com/AbdulManafSahito/Post-Flood-Disaster-Management"
+                target="_blank"
+                class="pub-lnk"
+                >Code</a
+              >
+            </div>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">
+              <a
+                href="https://doi.org/10.1016/j.bspc.2024.106144"
+                target="_blank"
+                >Enhancing Wrist Abnormality Detection with YOLO: Analysis of
+                State-of-the-Art Single-Stage Detection Models</a
+              ><span class="ptag collab">Co-Author</span>
+            </div>
+            <div class="pub-authors">
+              Ahmed, A., Imran, A.S., <em>Manaf, A.</em>, Kastrati, Z., &amp;
+              Daudpota, S.M.
+            </div>
+            <div class="pub-venue">
+              Published in
+              <span class="vn"
+                >Biomedical Signal Processing and Control (Elsevier)</span
+              >, 2024, vol. 93, 106144 &nbsp;·&nbsp; mAP 0.95 · Sensitivity 0.92
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://doi.org/10.1016/j.bspc.2024.106144"
+                target="_blank"
+                class="pub-lnk paper"
+                >Paper</a
+              ><a
+                href="https://huggingface.co/spaces/AbdulManafSahito/wrist-anomaly-detection"
+                target="_blank"
+                class="pub-lnk"
+                >Demo</a
+              >
+            </div>
+          </li>
+          <li class="pub-item">
+            <div class="pub-title">
+              <a href="https://dl.acm.org/doi/10.1145/3748493" target="_blank"
+                >Fake Reviews Detection on E-Commerce Websites Using Novel User
+                Behavioral Features: An Experimental Study</a
+              >
+            </div>
+            <div class="pub-authors">
+              Mughal, N., Mujtaba, G., Mughal, M.H., <em>Manaf, A.</em>, &amp;
+              Kamangar, Z.
+            </div>
+            <div class="pub-venue">
+              Published in
+              <span class="vn"
+                >ACM Transactions on Asian and Low-Resource Language Information
+                Processing</span
+              >, 2025
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://dl.acm.org/doi/10.1145/3748493"
+                target="_blank"
+                class="pub-lnk paper"
+                >Paper</a
+              ><a
+                href="https://github.com/AbdulManafSahito/Roman-Urdu-fake-review-detection"
+                target="_blank"
+                class="pub-lnk"
+                >Code</a
+              >
+            </div>
+          </li>
+        </ul>
+
+        <div class="sec-label">Conference Papers</div>
+        <ul class="pub-list">
+          <li class="pub-item">
+            <div class="pub-title">
+              <a
+                href="https://doi.org/10.1109/fit63703.2024.10838409"
+                target="_blank"
+                >Small Data, Big Impact: A Multi-Locale Bone Fracture Detection
+                on an Extremely Limited Dataset via Crack-Informed YOLOv9
+                Variants</a
+              ><span class="ptag conf">Conference</span>
+            </div>
+            <div class="pub-authors">
+              Ahmed, A., <em>Manaf, A.</em>, Imran, A.S., Kastrati, Z., &amp;
+              Daudpota, S.M.
+            </div>
+            <div class="pub-venue">
+              Published in
+              <span class="vn"
+                >2024 International Conference on Frontiers of Information
+                Technology (FIT)</span
+              >, pp. 1–6
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://doi.org/10.1109/fit63703.2024.10838409"
+                target="_blank"
+                class="pub-lnk paper"
+                >Paper</a
+              >
+            </div>
+          </li>
+        </ul>
+
+        <div class="sec-label">Under Review / In Progress</div>
+        <ul class="pub-list">
+          <li class="pub-item review">
+            <div class="pub-title">
+              EduRAG: An LLM-Powered Retrieval-Augmented Framework for
+              Educational Applications<span class="ptag rev">Under Review</span>
+            </div>
+            <div class="pub-authors">
+              <em>Manaf, A.</em>, et al. &nbsp;·&nbsp; GPT-RAG: 0.98 answer
+              relevancy · Mistral-RAG: 0.65–0.88 context precision
+            </div>
+            <div class="pub-venue">
+              Submitted to
+              <span class="vn">Discover Artificial Intelligence</span>
+              (Springer)
+            </div>
+            <div class="pub-links">
+              <a
+                href="https://edurag-chatbot.vercel.app"
+                target="_blank"
+                class="pub-lnk"
+                >Live Demo</a
+              >
+            </div>
+          </li>
+          <li class="pub-item review">
+            <div class="pub-title">
+              Multilingual LLM Benchmark: Evaluating 5 LLMs Across 36 Languages
+              with Hierarchical Language-Family Analysis<span class="ptag rev"
+                >In Progress</span
+              >
+            </div>
+            <div class="pub-authors"><em>Manaf, A.</em>, et al.</div>
+            <div class="pub-venue">Manuscript in preparation, 2026</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ═══════════ RESUME ════════════════════════════════════ -->
+    <div class="page" id="page-resume">
+      <div class="container">
+        <h2 class="sec-head">Resume</h2>
+
+        <div class="sec-label">Education</div>
+        <ul class="tl">
+          <li class="tl-item">
+            <div class="tl-yr">Jan 2024 –<br />Dec 2025</div>
+            <div class="tl-body">
+              <h4>Master of Science in Computer Science</h4>
+              <div class="org">Sukkur IBA University, Pakistan</div>
+              <p>GPA: 3.43 / 4.00 &nbsp;·&nbsp; Defended: February 2026</p>
+              <div class="tl-tags">
+                <span class="tl-tag gl">🏆 Ranked #1 in MS Cohort</span>
+                <span class="tl-tag gl">PM's Youth Laptop Scheme 2025</span>
+                <span class="tl-tag hl">NORPART-CONNECT Fellow — NTNU</span>
+              </div>
+              <div class="thesis-card">
+                <div class="th-label">Master's Thesis</div>
+                <h5>
+                  "A Multimodal Framework for Generating Lesion Descriptions
+                  from ROI-Guided Medical Images Using Vision-Language Models"
+                </h5>
+                <p>
+                  ROI-guided multimodal pipeline comparing MedFlamingo,
+                  MedLLaVA, MedGemma, and Qwen2-VL across full fine-tuning,
+                  LoRA, and zero-shot strategies on MedTrinity-25M (RAGAS
+                  metrics). Uncovered architecture-dependent ROI effects and a
+                  semantic similarity–factual correctness gap in medical AI.
+                </p>
+                <div class="sup">
+                  Supervisor: Dr. Ghulam Mujtaba Shaikh &nbsp;·&nbsp;
+                  Co-Supervisor: Dr. Sher Muhammad Daudpota &nbsp;·&nbsp;
+                  <a
+                    href="https://github.com/abdulmanafsahito/Thesis-Work"
+                    target="_blank"
+                    >Code ↗</a
+                  >
+                </div>
+              </div>
+              <p
+                style="
+                  margin-top: 0.58rem;
+                  font-size: 0.78rem;
+                  color: var(--muted);
+                "
+              >
+                <strong style="color: var(--tag-t)">Key Coursework:</strong>
+                Advanced Machine Learning · Advanced NLP · Computer Vision ·
+                Research Methodology · Analysis of Algorithms · Advanced Cyber
+                Security
+              </p>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-yr">Aug 2019 –<br />Jun 2023</div>
+            <div class="tl-body">
+              <h4>Bachelor of Science in Computer Science</h4>
+              <div class="org">Sukkur IBA University, Pakistan</div>
+              <p>GPA: 3.08 / 4.00</p>
+              <div class="tl-tags">
+                <span class="tl-tag gl">SEEF Scholarship (4-year, 2020)</span>
+              </div>
+              <p
+                style="
+                  margin-top: 0.5rem;
+                  font-size: 0.78rem;
+                  color: var(--muted);
+                "
+              >
+                <strong style="color: var(--tag-t)">Key Coursework:</strong>
+                Artificial Intelligence · ML · Robotics · Image Processing ·
+                Data Structures · Algorithms · Probability &amp; Statistics ·
+                Parallel &amp; Distributed Computing
+              </p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="sec-label">Research Experience</div>
+        <ul class="tl">
+          <li class="tl-item">
+            <div class="tl-yr">Jan 2025 –<br />May 2025</div>
+            <div class="tl-body">
+              <h4>Visiting Student Researcher</h4>
+              <div class="org">
+                Norwegian University of Science &amp; Technology (NTNU), Gjøvik,
+                Norway &nbsp;·&nbsp; NORPART-CONNECT Project
+              </div>
+              <ul>
+                <li>
+                  Conducted AI research for education and healthcare within
+                  international collaboration (ISA Research Group, Dr. Ali
+                  Shariq Imran &amp; Dr. Zenun Kastrati)
+                </li>
+                <li>
+                  Developed <strong>EduRAG</strong> — LLM-powered RAG framework;
+                  GPT-RAG achieved
+                  <strong>0.98 answer relevancy, 0.81 context recall</strong>;
+                  Gemini-RAG: 0.84 faithfulness; Mistral-RAG: 0.65–0.88 context
+                  precision; manuscript under review at
+                  <em>Discover AI</em> (Springer)
+                </li>
+                <li>
+                  Deployed interactive educational assistant:
+                  <a href="https://edurag-chatbot.vercel.app" target="_blank"
+                    >edurag-chatbot.vercel.app</a
+                  >
+                </li>
+                <li>
+                  Co-authored Swin-B Transformer multi-label chest X-ray
+                  classification paper — <strong>AUC 0.83, IoU 0.16</strong>;
+                  published in IEEE
+                </li>
+                <li>
+                  Demonstrated task-specific model trade-offs; DeepSeek/LLaMA
+                  showed lower correctness (0.45–0.63)
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag hl">NORPART-CONNECT</span
+                ><span class="tl-tag">RAG · LLMs</span
+                ><span class="tl-tag">Computer Vision</span
+                ><span class="tl-tag">Medical AI</span
+                ><span class="tl-tag">HPC (Idun)</span>
+              </div>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-yr">Nov 2023 –<br />May 2025</div>
+            <div class="tl-body">
+              <h4>Research Associate, Computer Vision</h4>
+              <div class="org">
+                Sukkur IBA University, Pakistan &nbsp;·&nbsp; Sindh HEC SRSP
+                Project
+              </div>
+              <ul>
+                <li>
+                  Led development of deep learning-based UAV-assisted flood
+                  disaster response systems; real-world data acquisition using
+                  DJI Mini 4K drones
+                </li>
+                <li>
+                  Proposed aerial image classification models addressing
+                  cross-region generalization and resolution challenges —
+                  <strong>98% accuracy, 92% F1-score</strong>; published in
+                  <em>IEEE Access</em>
+                </li>
+                <li>
+                  Comparative semantic segmentation analysis —
+                  <strong>Mask2Former (Swin-L) achieved 0.79 mIoU</strong> vs
+                  CNN-based methods (0.73 mIoU)
+                </li>
+                <li>
+                  Integrated explainable AI (LIME) for model interpretability in
+                  disaster management decision-making
+                </li>
+                <li>
+                  Extended to NLP: hate speech detection (coarse/fine-grained
+                  classification) and AI healthcare applications
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">Mask2Former</span
+                ><span class="tl-tag">YOLOv8</span
+                ><span class="tl-tag">XAI/LIME</span
+                ><span class="tl-tag">UAV Data</span
+                ><span class="tl-tag">Sindh HEC</span>
+              </div>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-yr">Nov 2022 –<br />Dec 2023</div>
+            <div class="tl-body">
+              <h4>Research Member</h4>
+              <div class="org">Deep-NLP Research Group (Remote)</div>
+              <ul>
+                <li>
+                  Co-authored wrist abnormality detection using YOLO-based
+                  single-stage object detection models
+                </li>
+                <li>
+                  Benchmarked YOLOv5–v8 against Faster R-CNN on GRAZPEDWRI-DX —
+                  YOLOv8: <strong>0.95 mAP, 0.92 sensitivity</strong>
+                </li>
+                <li>
+                  Published in
+                  <em>Biomedical Signal Processing and Control</em> (Elsevier)
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">YOLOv5–v8</span
+                ><span class="tl-tag">Object Detection</span
+                ><span class="tl-tag">Medical Imaging</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="sec-label">Industry Experience</div>
+        <ul class="tl">
+          <li class="tl-item">
+            <div class="tl-yr">Aug 2025 –<br />Present</div>
+            <div class="tl-body">
+              <h4>AI &amp; Backend Developer</h4>
+              <div class="org">
+                Sukkur IBA University (Sindh Government Projects), Pakistan
+              </div>
+              <ul>
+                <li>
+                  Designed and deployed
+                  <strong>AI-powered complaint similarity system</strong> using
+                  RAG for large-scale government complaint data analysis and
+                  retrieval
+                </li>
+                <li>
+                  Developed
+                  <strong>agentic AI-based email automation system</strong>,
+                  reducing manual workload from months to days during
+                  high-volume recruitment cycles
+                </li>
+                <li>
+                  Implemented backend services for candidate data verification
+                  and validation in government recruitment processes
+                </li>
+                <li>
+                  Built scalable backend and frontend modules including
+                  notification/announcement systems for real-time applicant
+                  communication
+                </li>
+                <li>
+                  Designed and maintained
+                  <strong>PostgreSQL database infrastructure</strong> for
+                  secure, high-availability data management
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">RAG</span
+                ><span class="tl-tag">Agentic AI</span
+                ><span class="tl-tag">FastAPI</span
+                ><span class="tl-tag">PostgreSQL</span
+                ><span class="tl-tag">Node.js</span>
+              </div>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-yr">Jun 2023 –<br />Nov 2023</div>
+            <div class="tl-body">
+              <h4>Machine Learning Engineer</h4>
+              <div class="org">Fastech Systems Ltd, Sukkur, Pakistan</div>
+              <ul>
+                <li>
+                  Developed AI-driven applications: automated content
+                  generation, recommendation systems, and sentiment analysis
+                </li>
+                <li>
+                  Built end-to-end pipelines for real-time audio sentiment
+                  analysis on streaming data
+                </li>
+                <li>
+                  Designed and deployed scalable ML workflows, improving model
+                  performance and system reliability
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">NLP</span
+                ><span class="tl-tag">Recommendation Systems</span
+                ><span class="tl-tag">Real-time Inference</span>
+              </div>
+            </div>
+          </li>
+          <li class="tl-item">
+            <div class="tl-yr">Mar 2023 –<br />May 2023</div>
+            <div class="tl-body">
+              <h4>Data Scientist Intern</h4>
+              <div class="org">CodeClause, Pune, India (Remote)</div>
+              <ul>
+                <li>
+                  Developed predictive models for stock market trend analysis
+                  using Python and scikit-learn
+                </li>
+                <li>
+                  Built classification models for wine quality prediction with
+                  feature engineering and statistical techniques
+                </li>
+                <li>
+                  Performed EDA, data preprocessing, and model evaluation to
+                  enhance prediction accuracy
+                </li>
+              </ul>
+              <div class="tl-tags">
+                <span class="tl-tag">Python</span
+                ><span class="tl-tag">scikit-learn</span
+                ><span class="tl-tag">EDA</span>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="sec-label">Technical Skills</div>
+        <div class="skills-grid">
+          <div class="sg">
+            <h4>Programming</h4>
+            <div class="stags">
+              <span class="stag core">Python</span
+              ><span class="stag core">PyTorch</span
+              ><span class="stag core">TensorFlow</span
+              ><span class="stag">HuggingFace</span
+              ><span class="stag">CUDA · Linux</span
+              ><span class="stag">JavaScript / TypeScript</span
+              ><span class="stag">Java · C++ · C# · Kotlin</span
+              ><span class="stag">SQL · MongoDB</span>
+            </div>
+          </div>
+          <div class="sg">
+            <h4>AI &amp; Machine Learning</h4>
+            <div class="stags">
+              <span class="stag core">Computer Vision</span
+              ><span class="stag core">NLP / LLMs</span
+              ><span class="stag core">Multimodal / VLMs</span
+              ><span class="stag">RAG · Multi-Agent</span
+              ><span class="stag">Explainable AI (XAI)</span
+              ><span class="stag">LoRA / QLoRA Fine-tuning</span
+              ><span class="stag">Data Fusion</span>
+            </div>
+          </div>
+          <div class="sg">
+            <h4>Frameworks &amp; Libraries</h4>
+            <div class="stags">
+              <span class="stag core">HuggingFace Transformers</span
+              ><span class="stag">LangChain</span
+              ><span class="stag">OpenCV · NumPy · Pandas</span
+              ><span class="stag">FastAPI · Flask</span
+              ><span class="stag">Node.js · Express.js</span
+              ><span class="stag">scikit-learn</span>
+            </div>
+          </div>
+          <div class="sg">
+            <h4>Cloud &amp; Infrastructure</h4>
+            <div class="stags">
+              <span class="stag core">AWS (S3, EC2, Bedrock)</span
+              ><span class="stag">Docker · Kubernetes</span
+              ><span class="stag">HPC / Idun (NTNU)</span
+              ><span class="stag">Git · GitHub · CI/CD</span
+              ><span class="stag">Vercel · PythonAnywhere</span
+              ><span class="stag">n8n · Cursor</span
+              ><span class="stag">PostgreSQL · MySQL · MongoDB</span>
+            </div>
+          </div>
         </div>
-        <p style="margin-top:.58rem;font-size:.78rem;color:var(--muted)"><strong style="color:var(--tag-t)">Key Coursework:</strong> Advanced Machine Learning · Advanced NLP · Computer Vision · Research Methodology · Analysis of Algorithms · Advanced Cyber Security</p>
-      </div>
-    </li>
-    <li class="tl-item">
-      <div class="tl-yr">Aug 2019 –<br>Jun 2023</div>
-      <div class="tl-body">
-        <h4>Bachelor of Science in Computer Science</h4>
-        <div class="org">Sukkur IBA University, Pakistan</div>
-        <p>GPA: 3.08 / 4.00</p>
-        <div class="tl-tags"><span class="tl-tag gl">SEEF Scholarship (4-year, 2020)</span></div>
-        <p style="margin-top:.5rem;font-size:.78rem;color:var(--muted)"><strong style="color:var(--tag-t)">Key Coursework:</strong> Artificial Intelligence · ML · Robotics · Image Processing · Data Structures · Algorithms · Probability &amp; Statistics · Parallel &amp; Distributed Computing</p>
-      </div>
-    </li>
-  </ul>
 
-  <div class="sec-label">Research Experience</div>
-  <ul class="tl">
-    <li class="tl-item">
-      <div class="tl-yr">Jan 2025 –<br>May 2025</div>
-      <div class="tl-body">
-        <h4>Visiting Student Researcher</h4>
-        <div class="org">Norwegian University of Science &amp; Technology (NTNU), Gjøvik, Norway &nbsp;·&nbsp; NORPART-CONNECT Project</div>
-        <ul>
-          <li>Conducted AI research for education and healthcare within international collaboration (ISA Research Group, Dr. Ali Shariq Imran &amp; Dr. Zenun Kastrati)</li>
-          <li>Developed <strong>EduRAG</strong> — LLM-powered RAG framework; GPT-RAG achieved <strong>0.98 answer relevancy, 0.81 context recall</strong>; Gemini-RAG: 0.84 faithfulness; Mistral-RAG: 0.65–0.88 context precision; manuscript under review at <em>Discover AI</em> (Springer)</li>
-          <li>Deployed interactive educational assistant: <a href="https://edurag-chatbot.vercel.app" target="_blank">edurag-chatbot.vercel.app</a></li>
-          <li>Co-authored Swin-B Transformer multi-label chest X-ray classification paper — <strong>AUC 0.83, IoU 0.16</strong>; published in IEEE</li>
-          <li>Demonstrated task-specific model trade-offs; DeepSeek/LLaMA showed lower correctness (0.45–0.63)</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag hl">NORPART-CONNECT</span><span class="tl-tag">RAG · LLMs</span><span class="tl-tag">Computer Vision</span><span class="tl-tag">Medical AI</span><span class="tl-tag">HPC (Idun)</span></div>
+        <div class="sec-label">References</div>
+        <div class="ref-grid">
+          <div class="ref-card">
+            <strong>Ali Shariq Imran</strong
+            ><span>Associate Professor, NTNU Gjøvik, Norway</span
+            ><a href="mailto:ali.imran@ntnu.no">ali.imran@ntnu.no</a>
+          </div>
+          <div class="ref-card">
+            <strong>Zenun Kastrati</strong
+            ><span>Associate Professor, LNU, Sweden</span
+            ><a href="mailto:zenun.kastrati@lnu.se">zenun.kastrati@lnu.se</a>
+          </div>
+          <div class="ref-card">
+            <strong>Sher M. Daudpota</strong
+            ><span>Professor, Sukkur IBA, Pakistan</span
+            ><a href="mailto:sher@iba-suk.edu.pk">sher@iba-suk.edu.pk</a>
+          </div>
+          <div class="ref-card">
+            <strong>Ghulam Mujtaba Shaikh</strong
+            ><span>Professor, Sukkur IBA, Pakistan</span
+            ><a href="mailto:mujtaba@iba-suk.edu.pk">mujtaba@iba-suk.edu.pk</a>
+          </div>
+        </div>
       </div>
-    </li>
-    <li class="tl-item">
-      <div class="tl-yr">Nov 2023 –<br>May 2025</div>
-      <div class="tl-body">
-        <h4>Research Associate, Computer Vision</h4>
-        <div class="org">Sukkur IBA University, Pakistan &nbsp;·&nbsp; Sindh HEC SRSP Project</div>
-        <ul>
-          <li>Led development of deep learning-based UAV-assisted flood disaster response systems; real-world data acquisition using DJI Mini 4K drones</li>
-          <li>Proposed aerial image classification models addressing cross-region generalization and resolution challenges — <strong>98% accuracy, 92% F1-score</strong>; published in <em>IEEE Access</em></li>
-          <li>Comparative semantic segmentation analysis — <strong>Mask2Former (Swin-L) achieved 0.79 mIoU</strong> vs CNN-based methods (0.73 mIoU)</li>
-          <li>Integrated explainable AI (LIME) for model interpretability in disaster management decision-making</li>
-          <li>Extended to NLP: hate speech detection (coarse/fine-grained classification) and AI healthcare applications</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag">Mask2Former</span><span class="tl-tag">YOLOv8</span><span class="tl-tag">XAI/LIME</span><span class="tl-tag">UAV Data</span><span class="tl-tag">Sindh HEC</span></div>
-      </div>
-    </li>
-    <li class="tl-item">
-      <div class="tl-yr">Nov 2022 –<br>Dec 2023</div>
-      <div class="tl-body">
-        <h4>Research Member</h4>
-        <div class="org">Deep-NLP Research Group (Remote)</div>
-        <ul>
-          <li>Co-authored wrist abnormality detection using YOLO-based single-stage object detection models</li>
-          <li>Benchmarked YOLOv5–v8 against Faster R-CNN on GRAZPEDWRI-DX — YOLOv8: <strong>0.95 mAP, 0.92 sensitivity</strong></li>
-          <li>Published in <em>Biomedical Signal Processing and Control</em> (Elsevier)</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag">YOLOv5–v8</span><span class="tl-tag">Object Detection</span><span class="tl-tag">Medical Imaging</span></div>
-      </div>
-    </li>
-  </ul>
-
-  <div class="sec-label">Industry Experience</div>
-  <ul class="tl">
-    <li class="tl-item">
-      <div class="tl-yr">Aug 2025 –<br>Present</div>
-      <div class="tl-body">
-        <h4>AI &amp; Backend Developer</h4>
-        <div class="org">Sukkur IBA University (Sindh Government Projects), Pakistan</div>
-        <ul>
-          <li>Designed and deployed <strong>AI-powered complaint similarity system</strong> using RAG for large-scale government complaint data analysis and retrieval</li>
-          <li>Developed <strong>agentic AI-based email automation system</strong>, reducing manual workload from months to days during high-volume recruitment cycles</li>
-          <li>Implemented backend services for candidate data verification and validation in government recruitment processes</li>
-          <li>Built scalable backend and frontend modules including notification/announcement systems for real-time applicant communication</li>
-          <li>Designed and maintained <strong>PostgreSQL database infrastructure</strong> for secure, high-availability data management</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag">RAG</span><span class="tl-tag">Agentic AI</span><span class="tl-tag">FastAPI</span><span class="tl-tag">PostgreSQL</span><span class="tl-tag">Node.js</span></div>
-      </div>
-    </li>
-    <li class="tl-item">
-      <div class="tl-yr">Jun 2023 –<br>Nov 2023</div>
-      <div class="tl-body">
-        <h4>Machine Learning Engineer</h4>
-        <div class="org">Fastech Systems Ltd, Sukkur, Pakistan</div>
-        <ul>
-          <li>Developed AI-driven applications: automated content generation, recommendation systems, and sentiment analysis</li>
-          <li>Built end-to-end pipelines for real-time audio sentiment analysis on streaming data</li>
-          <li>Designed and deployed scalable ML workflows, improving model performance and system reliability</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag">NLP</span><span class="tl-tag">Recommendation Systems</span><span class="tl-tag">Real-time Inference</span></div>
-      </div>
-    </li>
-    <li class="tl-item">
-      <div class="tl-yr">Mar 2023 –<br>May 2023</div>
-      <div class="tl-body">
-        <h4>Data Scientist Intern</h4>
-        <div class="org">CodeClause, Pune, India (Remote)</div>
-        <ul>
-          <li>Developed predictive models for stock market trend analysis using Python and scikit-learn</li>
-          <li>Built classification models for wine quality prediction with feature engineering and statistical techniques</li>
-          <li>Performed EDA, data preprocessing, and model evaluation to enhance prediction accuracy</li>
-        </ul>
-        <div class="tl-tags"><span class="tl-tag">Python</span><span class="tl-tag">scikit-learn</span><span class="tl-tag">EDA</span></div>
-      </div>
-    </li>
-  </ul>
-
-  <div class="sec-label">Technical Skills</div>
-  <div class="skills-grid">
-    <div class="sg">
-      <h4>Programming</h4>
-      <div class="stags"><span class="stag core">Python</span><span class="stag core">PyTorch</span><span class="stag core">TensorFlow</span><span class="stag">HuggingFace</span><span class="stag">CUDA · Linux</span><span class="stag">JavaScript / TypeScript</span><span class="stag">Java · C++ · C# · Kotlin</span><span class="stag">SQL · MongoDB</span></div>
     </div>
-    <div class="sg">
-      <h4>AI &amp; Machine Learning</h4>
-      <div class="stags"><span class="stag core">Computer Vision</span><span class="stag core">NLP / LLMs</span><span class="stag core">Multimodal / VLMs</span><span class="stag">RAG · Multi-Agent</span><span class="stag">Explainable AI (XAI)</span><span class="stag">LoRA / QLoRA Fine-tuning</span><span class="stag">Data Fusion</span></div>
+
+    <!-- ═══════════ PROJECTS ══════════════════════════════════ -->
+    <div class="page" id="page-projects">
+      <div class="container">
+        <h2 class="sec-head">Projects</h2>
+        <div class="proj-filters">
+          <button class="filt active" onclick="filterProjects('all', this)">
+            All
+          </button>
+          <button class="filt" onclick="filterProjects('medical', this)">
+            Medical AI
+          </button>
+          <button class="filt" onclick="filterProjects('vision', this)">
+            Computer Vision
+          </button>
+          <button class="filt" onclick="filterProjects('nlp', this)">
+            NLP / LLM
+          </button>
+          <button class="filt" onclick="filterProjects('agentic', this)">
+            Agentic AI
+          </button>
+          <button class="filt" onclick="filterProjects('web', this)">
+            Web / Fullstack
+          </button>
+        </div>
+        <div class="proj-grid" id="proj-grid">
+          <div class="proj-card" data-cat="medical">
+            <div class="proj-placeholder">🧠</div>
+            <div class="proj-body">
+              <div class="proj-cat">Medical AI · VLM · MS Thesis</div>
+              <div class="proj-title">
+                ROI-Guided Multimodal Lesion Description Framework
+              </div>
+              <div class="proj-desc">
+                Benchmarked MedFlamingo, MedLLaVA, MedGemma, Qwen2-VL with
+                LoRA/full fine-tuning on MedTrinity-25M. RAGAS evaluation.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://github.com/abdulmanafsahito/Thesis-Work"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="medical vision">
+            <img
+              src="./assets/images/projects/chest_prediatric.png"
+              alt="Pediatric CXR"
+              class="proj-img"
+              onerror="this.style.display = 'none'"
+            />
+            <div class="proj-body">
+              <div class="proj-cat">Medical AI · Computer Vision</div>
+              <div class="proj-title">
+                Pediatric Chest X-ray Pneumonia Classification
+              </div>
+              <div class="proj-desc">
+                CNN + GAN-based data balancing for pediatric pneumonia
+                classification on imbalanced clinical datasets.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://huggingface.co/spaces/AbdulManafSahito/Pediatric-Chest-Xray-Pneumonia-Classification-System"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/Pediatric-Chest-Pneumonia-Classification-Leveraging-Traditional-CNN-with-GAN-for-Data-Balancing"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="medical vision">
+            <img
+              src="./assets/images/projects/wrist-detection-demo.png"
+              alt="Wrist Detection"
+              class="proj-img"
+              onerror="this.style.display = 'none'"
+            />
+            <div class="proj-body">
+              <div class="proj-cat">Medical AI · Object Detection</div>
+              <div class="proj-title">
+                Pediatric Wrist Abnormality Detection System
+              </div>
+              <div class="proj-desc">
+                YOLOv5–v8 benchmarking on GRAZPEDWRI-DX. YOLOv8: 0.95 mAP, 0.92
+                sensitivity. Published in Elsevier BSPC.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://huggingface.co/spaces/AbdulManafSahito/wrist-anomaly-detection"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/Pediatric-Wrist-Abnormality-Detection-System"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="vision">
+            <div class="proj-placeholder">🌊</div>
+            <div class="proj-body">
+              <div class="proj-cat">Computer Vision · Disaster AI</div>
+              <div class="proj-title">
+                Post-Flood Scene Analysis (Classification + Segmentation)
+              </div>
+              <div class="proj-desc">
+                98% accuracy aerial classification + Mask2Former segmentation
+                (Swin-L, 0.79 mIoU). XAI-LIME. Published in IEEE Access.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://abdulmanaf.me/Post-Flood-Disaster-Management/Classification/"
+                  target="_blank"
+                  class="plnk demo"
+                  >Project Page</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/Post-Flood-Disaster-Management"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="vision">
+            <div class="proj-placeholder">👁️</div>
+            <div class="proj-body">
+              <div class="proj-cat">Computer Vision · OCR</div>
+              <div class="proj-title">
+                Vision OCR — Image Understanding with Gemini &amp; GPT
+              </div>
+              <div class="proj-desc">
+                Multimodal OCR and document understanding powered by Gemini and
+                GPT-4 Vision.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://ai-vision-ocr.vercel.app/"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/abdulmanafsahito/Vision-OCR"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="nlp">
+            <div class="proj-placeholder">📚</div>
+            <div class="proj-body">
+              <div class="proj-cat">NLP · RAG · Education</div>
+              <div class="proj-title">
+                EduRAG — Educational RAG Chatbot Framework
+              </div>
+              <div class="proj-desc">
+                LLM-powered RAG with course material integration. GPT-RAG: 0.98
+                answer relevancy. Under review at Discover AI (Springer).
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://edurag-chatbot.vercel.app"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="nlp">
+            <div class="proj-placeholder">🌍</div>
+            <div class="proj-body">
+              <div class="proj-cat">NLP · LLM Benchmarking</div>
+              <div class="proj-title">
+                Multilingual LLM Benchmark (36 Languages)
+              </div>
+              <div class="proj-desc">
+                Evaluating 5 LLMs across 36 languages with hierarchical
+                language-family analytical lens. Manuscript in preparation.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://github.com/abdulmanafsahito"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="nlp">
+            <div class="proj-placeholder">💬</div>
+            <div class="proj-body">
+              <div class="proj-cat">NLP · Assessment</div>
+              <div class="proj-title">CortexTest: LLM Assessment Tool</div>
+              <div class="proj-desc">
+                AI-powered educational assessment system evaluating LLM
+                capabilities in structured learning contexts.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://edu-scan-assist.vercel.app/"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/CortexTest-LLM-Assessment-Too"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="agentic">
+            <div class="proj-placeholder">💹</div>
+            <div class="proj-body">
+              <div class="proj-cat">Agentic AI · Finance</div>
+              <div class="proj-title">AI Finance Agent Team</div>
+              <div class="proj-desc">
+                Multi-agent financial intelligence system for market analysis
+                and investment research powered by GPT-4.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://manafai.pythonanywhere.com/finance_agent"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/AI-Finance-Agent-Team"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="agentic">
+            <div class="proj-placeholder">🔬</div>
+            <div class="proj-body">
+              <div class="proj-cat">Agentic AI · Research</div>
+              <div class="proj-title">
+                AI Research Agent — GPT-4 Powered Reports
+              </div>
+              <div class="proj-desc">
+                Automated research report generation with multi-step reasoning
+                and web search synthesis.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://manafai.pythonanywhere.com/research_agent"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/AbdulManafSahito/AI-Research-Agent"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="agentic web">
+            <div class="proj-placeholder">⚡</div>
+            <div class="proj-body">
+              <div class="proj-cat">Agentic AI · Developer Tool</div>
+              <div class="proj-title">PromptFlow Studio</div>
+              <div class="proj-desc">
+                Visual workspace for designing, testing, and managing AI prompt
+                workflows collaboratively.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://prompt-flow-studio.vercel.app/"
+                  target="_blank"
+                  class="plnk demo"
+                  >Demo</a
+                ><a
+                  href="https://github.com/abdulmanafsahito/PromptFlow-Studio"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="web agentic">
+            <div class="proj-placeholder">🏛️</div>
+            <div class="proj-body">
+              <div class="proj-cat">Fullstack · Government AI</div>
+              <div class="proj-title">Sindh Government AI Platform</div>
+              <div class="proj-desc">
+                AI-powered complaint similarity (RAG), agentic email automation,
+                and recruitment backend for government-scale operations.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://github.com/abdulmanafsahito"
+                  target="_blank"
+                  class="plnk"
+                  >GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="proj-card" data-cat="web vision nlp">
+            <div class="proj-placeholder">⏳</div>
+            <div class="proj-body">
+              <div class="proj-cat">Web · AI Education</div>
+              <div class="proj-title">
+                Epoch Studio — Practical AI &amp; Engineering Tutorials
+              </div>
+              <div class="proj-desc">
+                Tutorial platform with 400+ hands-on guides across deep
+                learning, computer vision, LLMs and applied AI, each with
+                runnable code from data loading to inference.
+              </div>
+              <div class="proj-links">
+                <a
+                  href="https://epoch-studio.netlify.app/"
+                  target="_blank"
+                  class="plnk demo"
+                  >Live Site</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
-    <div class="sg">
-      <h4>Frameworks &amp; Libraries</h4>
-      <div class="stags"><span class="stag core">HuggingFace Transformers</span><span class="stag">LangChain</span><span class="stag">OpenCV · NumPy · Pandas</span><span class="stag">FastAPI · Flask</span><span class="stag">Node.js · Express.js</span><span class="stag">scikit-learn</span></div>
+
+    <!-- ═══════════ ACHIEVEMENTS ════════════════════════════ -->
+    <div class="page" id="page-achievements">
+      <div class="container">
+        <h2 class="sec-head">Achievements</h2>
+
+        <div class="ntnu-block">
+          <h3>🇳🇴 NORPART-CONNECT Research Fellowship — NTNU, Norway</h3>
+          <p>
+            Selected for a fully-funded 6-month Research Fellowship at the
+            Norwegian University of Science and Technology (NTNU), Gjøvik,
+            Norway (January – May 2025). Collaborated with the Intelligent
+            Systems &amp; Analytics (ISA) Research Group under Associate
+            Professor Dr. Ali Shariq Imran as part of the NORPART-CONNECT
+            bilateral Norway–Pakistan research project.
+          </p>
+          <p>
+            <strong>Outcomes:</strong> IEEE publication on Swin-B CXR
+            classification (AUC 0.83) · EduRAG under review at Springer ·
+            GPT-RAG 0.98 answer relevancy · Traveled across 9 countries during
+            exchange
+          </p>
+          <div class="ntnu-links">
+            <a
+              href="./assets/images/certificates/Confirmation_Student_Status_Digitally_Signed.pdf"
+              target="_blank"
+              class="ntnu-link"
+              >View Certificate</a
+            >
+            <a
+              href="https://ieeexplore.ieee.org/document/11357941/"
+              target="_blank"
+              class="ntnu-link"
+              >IEEE Paper</a
+            >
+            <a
+              href="https://edurag-chatbot.vercel.app"
+              target="_blank"
+              class="ntnu-link"
+              >EduRAG Demo</a
+            >
+          </div>
+        </div>
+
+        <div class="ach-grid">
+          <div class="ach-card gold">
+            <div class="ach-icon">🏆</div>
+            <div class="ach-title">Ranked #1 in MS CS Batch</div>
+            <div class="ach-desc">
+              Highest GPA (3.43/4.00) in the MS Computer Science cohort at
+              Sukkur IBA University, graduating Dec 2025.
+            </div>
+          </div>
+          <div class="ach-card gold">
+            <div class="ach-icon">💻</div>
+            <div class="ach-title">PM's Youth Laptop Scheme 2025</div>
+            <div class="ach-desc">
+              Awarded under Hunarmand Pakistan (Prime Minister's Youth
+              Programme) for academic excellence as the top MS CS graduate.
+            </div>
+          </div>
+          <div class="ach-card blue">
+            <div class="ach-icon">🇳🇴</div>
+            <div class="ach-title">NTNU NORPART-CONNECT Fellow</div>
+            <div class="ach-desc">
+              Fully-funded 6-month international research exchange at NTNU
+              Norway (Jan–May 2025). Competitive bilateral Norway–Pakistan
+              selection.
+            </div>
+          </div>
+          <div class="ach-card green">
+            <div class="ach-icon">🎓</div>
+            <div class="ach-title">SEEF Scholarship (4-Year, 2020)</div>
+            <div class="ach-desc">
+              Sindh Educational Endowment Fund merit scholarship covering the
+              full BS Computer Science degree at IBA Sukkur.
+              <a href="https://seef.sindh.gov.pk/" target="_blank"
+                >seef.sindh.gov.pk</a
+              >
+            </div>
+          </div>
+          <div class="ach-card blue">
+            <div class="ach-icon">📄</div>
+            <div class="ach-title">5 Research Papers Published</div>
+            <div class="ach-desc">
+              Published in IEEE Access, IEEE (FIT 2024), Elsevier BSPC, and ACM
+              Transactions — computer vision, medical imaging, and NLP.
+            </div>
+          </div>
+          <div class="ach-card gold">
+            <div class="ach-icon">🌍</div>
+            <div class="ach-title">9 Countries Explored</div>
+            <div class="ach-desc">
+              Norway · Poland · Hungary · Austria · Czech Republic · Germany ·
+              Spain · Pakistan · Saudi Arabia — during the NTNU exchange &amp;
+              personal travel.
+            </div>
+          </div>
+          <div class="ach-card green">
+            <div class="ach-icon">🤖</div>
+            <div class="ach-title">MS Thesis Defended</div>
+            <div class="ach-desc">
+              Successfully defended Feb 2026 — ROI-guided multimodal VLMs for
+              medical image lesion description generation.
+            </div>
+          </div>
+          <div class="ach-card blue">
+            <div class="ach-icon">⚡</div>
+            <div class="ach-title">HPC Access — Idun Cluster (NTNU)</div>
+            <div class="ach-desc">
+              Access to NTNU's Idun HPC cluster for large-scale deep learning
+              experiments during the NORPART-CONNECT fellowship.
+            </div>
+          </div>
+        </div>
+
+        <div class="sec-label" style="margin-top: 1.5rem">
+          Sindh Educational Endowment Fund (SEEF) — Detail
+        </div>
+        <div
+          style="
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 1.2rem 1.4rem;
+            font-size: 0.82rem;
+            line-height: 1.7;
+            color: var(--muted);
+          "
+        >
+          <p style="margin-bottom: 0.5rem">
+            <strong style="color: var(--text)"
+              >Sindh Educational Endowment Fund (SEEF)</strong
+            >
+            is registered vide Trust Deed No. 625/2020. The programme provides
+            need-based scholarships to meritorious students in Sindh for higher
+            education. I was awarded the SEEF Scholarship in 2020, which
+            supported my entire four-year BS Computer Science studies at Sukkur
+            IBA University.
+          </p>
+          <p>
+            <a href="https://seef.sindh.gov.pk/" target="_blank"
+              >Official SEEF portal →</a
+            >
+            &nbsp;·&nbsp;
+            <a href="https://form-seef.com/" target="_blank">form-seef.com →</a>
+          </p>
+        </div>
+      </div>
     </div>
-    <div class="sg">
-      <h4>Cloud &amp; Infrastructure</h4>
-      <div class="stags"><span class="stag core">AWS (S3, EC2, Bedrock)</span><span class="stag">Docker · Kubernetes</span><span class="stag">HPC / Idun (NTNU)</span><span class="stag">Git · GitHub · CI/CD</span><span class="stag">Vercel · PythonAnywhere</span><span class="stag">n8n · Cursor</span><span class="stag">PostgreSQL · MySQL · MongoDB</span></div>
+
+    <!-- ═══════════ CERTIFICATES ════════════════════════════ -->
+    <div class="page" id="page-certificates">
+      <div class="container">
+        <h2 class="sec-head">Certifications</h2>
+
+        <div class="sec-label">AI &amp; Deep Learning Specializations</div>
+        <div class="cert-grid">
+          <a
+            href="https://coursera.org/share/0ae64a8759c46a599931fda05d56311d"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/specilization_gen_ai.png"
+              alt="Gen AI Learning Path"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">AI Specialization · Google Cloud</div>
+              <div class="cert-title">
+                Introduction to Generative AI Learning Path
+              </div>
+              <div class="cert-meta">April 3, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/a567259b0e27277455ebbf14b64ef49b"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/intro_responsibleAI_applying.png"
+              alt="Responsible AI Applying"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">AI Ethics · Google Cloud</div>
+              <div class="cert-title">
+                Responsible AI: Applying AI Principles with Google Cloud
+              </div>
+              <div class="cert-meta">April 3, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/b454f0303bed5b36a0a46284916127c2"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/ai_responsible.png"
+              alt="Intro Responsible AI"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">AI Ethics · Google Cloud</div>
+              <div class="cert-title">Introduction to Responsible AI</div>
+              <div class="cert-meta">April 3, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/c99276d3657e552165884ba02d8e1e75"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/intro_llms.png"
+              alt="Intro LLMs"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · Google Cloud</div>
+              <div class="cert-title">
+                Introduction to Large Language Models
+              </div>
+              <div class="cert-meta">April 3, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/4af4a60b27703c0ec421dc3a3753438d"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/intro_genAI.png"
+              alt="Intro GenAI"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · Google Cloud</div>
+              <div class="cert-title">Introduction to Generative AI</div>
+              <div class="cert-meta">April 2, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/a4daf1933fa496cbb742905fc01e5c2b"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/rag_intro.png"
+              alt="RAG Intro"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · Duke University</div>
+              <div class="cert-title">
+                Introduction to Retrieval Augmented Generation (RAG)
+              </div>
+              <div class="cert-meta">March 29, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/701e51631a923c2d906230f90f8291fb"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/sequence_models.png"
+              alt="Sequence Models"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · DeepLearning.AI</div>
+              <div class="cert-title">Sequence Models</div>
+              <div class="cert-meta">March 16, 2025 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/750b2d40d61eb434f7114f502287b716"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/cnn.png"
+              alt="CNN"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · DeepLearning.AI</div>
+              <div class="cert-title">Convolutional Neural Networks</div>
+              <div class="cert-meta">February 15, 2024 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/b66a7cc6e364760f64e562cf693a3543"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/structuring_machine_learning.png"
+              alt="Structuring ML"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · DeepLearning.AI</div>
+              <div class="cert-title">
+                Structuring Machine Learning Projects
+              </div>
+              <div class="cert-meta">February 8, 2024 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/f84ed8e2af13f7d1aceb812fc33560ff"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Hyperparameter.png"
+              alt="Hyperparameter Tuning"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · DeepLearning.AI</div>
+              <div class="cert-title">
+                Improving Deep Neural Networks: Hyperparameter Tuning,
+                Regularization &amp; Optimization
+              </div>
+              <div class="cert-meta">February 8, 2024 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/78fe455586f657676a78558e9d5412e1"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Neural Networks and Deep Learning.png"
+              alt="Neural Networks"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Deep Learning · DeepLearning.AI</div>
+              <div class="cert-title">Neural Networks and Deep Learning</div>
+              <div class="cert-meta">March 1, 2023 · Coursera</div>
+            </div></a
+          >
+        </div>
+
+        <div class="sec-label">Data Science &amp; Databases</div>
+        <div class="cert-grid">
+          <a
+            href="https://coursera.org/share/58563abd7fb15320763d660a3631210c"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/What is Data Science.png"
+              alt="Data Science"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Data Science · IBM</div>
+              <div class="cert-title">What is Data Science?</div>
+              <div class="cert-meta">February 15, 2023 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://www.datacamp.com/courses/introduction-to-relational-databases-in-sql"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Relational DB.PNG"
+              alt="Relational Databases"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Database · DataCamp</div>
+              <div class="cert-title">
+                Introduction to Relational Databases in SQL
+              </div>
+              <div class="cert-meta">April 24, 2021 · DataCamp</div>
+            </div></a
+          >
+          <a href="#" class="cert-card"
+            ><img
+              src="./assets/images/certificates/SQL.PNG"
+              alt="SQL"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Database · DataCamp</div>
+              <div class="cert-title">Introduction to SQL</div>
+              <div class="cert-meta">April 21, 2021 · DataCamp</div>
+            </div></a
+          >
+        </div>
+
+        <div class="sec-label">Programming &amp; Web Development</div>
+        <div class="cert-grid">
+          <a
+            href="https://coursera.org/share/fba6814c1197ab08366da5e38d51ffef"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Python.PNG"
+              alt="Python"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Programming · University of Michigan</div>
+              <div class="cert-title">
+                Programming for Everybody (Getting Started with Python)
+              </div>
+              <div class="cert-meta">July 25, 2020 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://coursera.org/share/d165f52ed1e931bf849f484ce40bdde6"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/HTML5.PNG"
+              alt="HTML5"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">
+                Web Development · University of Michigan
+              </div>
+              <div class="cert-title">Introduction to HTML5</div>
+              <div class="cert-meta">July 24, 2020 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://www.coursera.org/account/accomplishments/verify/3X43N3M79MCA"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Firebase.PNG"
+              alt="Firebase"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Android Development · Coursera</div>
+              <div class="cert-title">Build a Firebase Android Application</div>
+              <div class="cert-meta">February 15, 2023 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://www.sololearn.com/certificates/CT-NUKNC2KG"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Kotlin.png"
+              alt="Kotlin"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Programming · Sololearn</div>
+              <div class="cert-title">Kotlin Fundamentals</div>
+              <div class="cert-meta">September 1, 2022 · Sololearn</div>
+            </div></a
+          >
+        </div>
+
+        <div class="sec-label">Mathematics &amp; Engineering</div>
+        <div class="cert-grid">
+          <a
+            href="https://coursera.org/share/6b818400b840c983352c78e31541e98d"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/Mathematical_Thinking.png"
+              alt="Mathematical Thinking"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Computer Science · UC San Diego / HSE</div>
+              <div class="cert-title">
+                Mathematical Thinking in Computer Science
+              </div>
+              <div class="cert-meta">July 14, 2020 · Coursera</div>
+            </div></a
+          >
+          <a
+            href="https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted"
+            target="_blank"
+            class="cert-card"
+            ><img
+              src="./assets/images/certificates/matlab.PNG"
+              alt="MATLAB"
+              class="cert-img"
+              loading="lazy"
+            />
+            <div class="cert-body">
+              <div class="cert-cat">Engineering · MathWorks</div>
+              <div class="cert-title">MATLAB Onramp</div>
+              <div class="cert-meta">March 23, 2022 · MathWorks Academy</div>
+            </div></a
+          >
+        </div>
+      </div>
     </div>
-  </div>
 
-  <div class="sec-label">References</div>
-  <div class="ref-grid">
-    <div class="ref-card"><strong>Ali Shariq Imran</strong><span>Associate Professor, NTNU Gjøvik, Norway</span><a href="mailto:ali.imran@ntnu.no">ali.imran@ntnu.no</a></div>
-    <div class="ref-card"><strong>Zenun Kastrati</strong><span>Associate Professor, LNU, Sweden</span><a href="mailto:zenun.kastrati@lnu.se">zenun.kastrati@lnu.se</a></div>
-    <div class="ref-card"><strong>Sher M. Daudpota</strong><span>Professor, Sukkur IBA, Pakistan</span><a href="mailto:sher@iba-suk.edu.pk">sher@iba-suk.edu.pk</a></div>
-    <div class="ref-card"><strong>Ghulam Mujtaba Shaikh</strong><span>Professor, Sukkur IBA, Pakistan</span><a href="mailto:mujtaba@iba-suk.edu.pk">mujtaba@iba-suk.edu.pk</a></div>
-  </div>
-</div></div>
+    <!-- ── Footer ─────────────────────────────────────────── -->
+    <footer>
+      Abdul Manaf &nbsp;·&nbsp; Gjøvik, Norway &nbsp;·&nbsp;
+      <a href="mailto:abdulmanafsahito@gmail.com">abdulmanafsahito@gmail.com</a>
+      &nbsp;·&nbsp;
+      <a
+        href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en"
+        target="_blank"
+        >Google Scholar</a
+      >
+      &nbsp;·&nbsp;
+      <a href="https://github.com/abdulmanafsahito" target="_blank">GitHub</a>
+      &nbsp;·&nbsp;
+      <a href="https://abdulmanaf.me" target="_blank">abdulmanaf.me</a>
+    </footer>
 
-
-<!-- ═══════════ PROJECTS ══════════════════════════════════ -->
-<div class="page" id="page-projects"><div class="container">
-  <h2 class="sec-head">Projects</h2>
-  <div class="proj-filters">
-    <button class="filt active" onclick="filterProjects('all',this)">All</button>
-    <button class="filt" onclick="filterProjects('medical',this)">Medical AI</button>
-    <button class="filt" onclick="filterProjects('vision',this)">Computer Vision</button>
-    <button class="filt" onclick="filterProjects('nlp',this)">NLP / LLM</button>
-    <button class="filt" onclick="filterProjects('agentic',this)">Agentic AI</button>
-    <button class="filt" onclick="filterProjects('web',this)">Web / Fullstack</button>
-  </div>
-  <div class="proj-grid" id="proj-grid">
-    <div class="proj-card" data-cat="medical"><div class="proj-placeholder">🧠</div><div class="proj-body"><div class="proj-cat">Medical AI · VLM · MS Thesis</div><div class="proj-title">ROI-Guided Multimodal Lesion Description Framework</div><div class="proj-desc">Benchmarked MedFlamingo, MedLLaVA, MedGemma, Qwen2-VL with LoRA/full fine-tuning on MedTrinity-25M. RAGAS evaluation.</div><div class="proj-links"><a href="https://github.com/abdulmanafsahito/Thesis-Work" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="medical vision"><img src="./assets/images/projects/chest_prediatric.png" alt="Pediatric CXR" class="proj-img" onerror="this.style.display='none'" /><div class="proj-body"><div class="proj-cat">Medical AI · Computer Vision</div><div class="proj-title">Pediatric Chest X-ray Pneumonia Classification</div><div class="proj-desc">CNN + GAN-based data balancing for pediatric pneumonia classification on imbalanced clinical datasets.</div><div class="proj-links"><a href="https://huggingface.co/spaces/AbdulManafSahito/Pediatric-Chest-Xray-Pneumonia-Classification-System" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/AbdulManafSahito/Pediatric-Chest-Pneumonia-Classification-Leveraging-Traditional-CNN-with-GAN-for-Data-Balancing" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="medical vision"><img src="./assets/images/projects/wrist-detection-demo.png" alt="Wrist Detection" class="proj-img" onerror="this.style.display='none'" /><div class="proj-body"><div class="proj-cat">Medical AI · Object Detection</div><div class="proj-title">Pediatric Wrist Abnormality Detection System</div><div class="proj-desc">YOLOv5–v8 benchmarking on GRAZPEDWRI-DX. YOLOv8: 0.95 mAP, 0.92 sensitivity. Published in Elsevier BSPC.</div><div class="proj-links"><a href="https://huggingface.co/spaces/AbdulManafSahito/wrist-anomaly-detection" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/AbdulManafSahito/Pediatric-Wrist-Abnormality-Detection-System" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="vision"><div class="proj-placeholder">🌊</div><div class="proj-body"><div class="proj-cat">Computer Vision · Disaster AI</div><div class="proj-title">Post-Flood Scene Analysis (Classification + Segmentation)</div><div class="proj-desc">98% accuracy aerial classification + Mask2Former segmentation (Swin-L, 0.79 mIoU). XAI-LIME. Published in IEEE Access.</div><div class="proj-links"><a href="https://abdulmanaf.me/Post-Flood-Disaster-Management/Classification/" target="_blank" class="plnk demo">Project Page</a><a href="https://github.com/AbdulManafSahito/Post-Flood-Disaster-Management" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="vision"><div class="proj-placeholder">👁️</div><div class="proj-body"><div class="proj-cat">Computer Vision · OCR</div><div class="proj-title">Vision OCR — Image Understanding with Gemini &amp; GPT</div><div class="proj-desc">Multimodal OCR and document understanding powered by Gemini and GPT-4 Vision.</div><div class="proj-links"><a href="https://ai-vision-ocr.vercel.app/" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/abdulmanafsahito/Vision-OCR" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="nlp"><div class="proj-placeholder">📚</div><div class="proj-body"><div class="proj-cat">NLP · RAG · Education</div><div class="proj-title">EduRAG — Educational RAG Chatbot Framework</div><div class="proj-desc">LLM-powered RAG with course material integration. GPT-RAG: 0.98 answer relevancy. Under review at Discover AI (Springer).</div><div class="proj-links"><a href="https://edurag-chatbot.vercel.app" target="_blank" class="plnk demo">Demo</a></div></div></div>
-    <div class="proj-card" data-cat="nlp"><div class="proj-placeholder">🌍</div><div class="proj-body"><div class="proj-cat">NLP · LLM Benchmarking</div><div class="proj-title">Multilingual LLM Benchmark (36 Languages)</div><div class="proj-desc">Evaluating 5 LLMs across 36 languages with hierarchical language-family analytical lens. Manuscript in preparation.</div><div class="proj-links"><a href="https://github.com/abdulmanafsahito" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="nlp"><div class="proj-placeholder">💬</div><div class="proj-body"><div class="proj-cat">NLP · Assessment</div><div class="proj-title">CortexTest: LLM Assessment Tool</div><div class="proj-desc">AI-powered educational assessment system evaluating LLM capabilities in structured learning contexts.</div><div class="proj-links"><a href="https://edu-scan-assist.vercel.app/" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/AbdulManafSahito/CortexTest-LLM-Assessment-Too" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="agentic"><div class="proj-placeholder">💹</div><div class="proj-body"><div class="proj-cat">Agentic AI · Finance</div><div class="proj-title">AI Finance Agent Team</div><div class="proj-desc">Multi-agent financial intelligence system for market analysis and investment research powered by GPT-4.</div><div class="proj-links"><a href="https://manafai.pythonanywhere.com/finance_agent" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/AbdulManafSahito/AI-Finance-Agent-Team" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="agentic"><div class="proj-placeholder">🔬</div><div class="proj-body"><div class="proj-cat">Agentic AI · Research</div><div class="proj-title">AI Research Agent — GPT-4 Powered Reports</div><div class="proj-desc">Automated research report generation with multi-step reasoning and web search synthesis.</div><div class="proj-links"><a href="https://manafai.pythonanywhere.com/research_agent" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/AbdulManafSahito/AI-Research-Agent" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="agentic web"><div class="proj-placeholder">⚡</div><div class="proj-body"><div class="proj-cat">Agentic AI · Developer Tool</div><div class="proj-title">PromptFlow Studio</div><div class="proj-desc">Visual workspace for designing, testing, and managing AI prompt workflows collaboratively.</div><div class="proj-links"><a href="https://prompt-flow-studio.vercel.app/" target="_blank" class="plnk demo">Demo</a><a href="https://github.com/abdulmanafsahito/PromptFlow-Studio" target="_blank" class="plnk">GitHub</a></div></div></div>
-    <div class="proj-card" data-cat="web agentic"><div class="proj-placeholder">🏛️</div><div class="proj-body"><div class="proj-cat">Fullstack · Government AI</div><div class="proj-title">Sindh Government AI Platform</div><div class="proj-desc">AI-powered complaint similarity (RAG), agentic email automation, and recruitment backend for government-scale operations.</div><div class="proj-links"><a href="https://github.com/abdulmanafsahito" target="_blank" class="plnk">GitHub</a></div></div></div>
-  </div>
-</div></div>
-
-
-<!-- ═══════════ ACHIEVEMENTS ════════════════════════════ -->
-<div class="page" id="page-achievements"><div class="container">
-  <h2 class="sec-head">Achievements</h2>
-
-  <div class="ntnu-block">
-    <h3>🇳🇴 NORPART-CONNECT Research Fellowship — NTNU, Norway</h3>
-    <p>Selected for a fully-funded 6-month Research Fellowship at the Norwegian University of Science and Technology (NTNU), Gjøvik, Norway (January – May 2025). Collaborated with the Intelligent Systems &amp; Analytics (ISA) Research Group under Associate Professor Dr. Ali Shariq Imran as part of the NORPART-CONNECT bilateral Norway–Pakistan research project.</p>
-    <p><strong>Outcomes:</strong> IEEE publication on Swin-B CXR classification (AUC 0.83) · EduRAG under review at Springer · GPT-RAG 0.98 answer relevancy · Traveled across 9 countries during exchange</p>
-    <div class="ntnu-links">
-      <a href="./assets/images/certificates/Confirmation_Student_Status_Digitally_Signed.pdf" target="_blank" class="ntnu-link">View Certificate</a>
-      <a href="https://ieeexplore.ieee.org/document/11357941/" target="_blank" class="ntnu-link">IEEE Paper</a>
-      <a href="https://edurag-chatbot.vercel.app" target="_blank" class="ntnu-link">EduRAG Demo</a>
-    </div>
-  </div>
-
-  <div class="ach-grid">
-    <div class="ach-card gold"><div class="ach-icon">🏆</div><div class="ach-title">Ranked #1 in MS CS Batch</div><div class="ach-desc">Highest GPA (3.43/4.00) in the MS Computer Science cohort at Sukkur IBA University, graduating Dec 2025.</div></div>
-    <div class="ach-card gold"><div class="ach-icon">💻</div><div class="ach-title">PM's Youth Laptop Scheme 2025</div><div class="ach-desc">Awarded under Hunarmand Pakistan (Prime Minister's Youth Programme) for academic excellence as the top MS CS graduate.</div></div>
-    <div class="ach-card blue"><div class="ach-icon">🇳🇴</div><div class="ach-title">NTNU NORPART-CONNECT Fellow</div><div class="ach-desc">Fully-funded 6-month international research exchange at NTNU Norway (Jan–May 2025). Competitive bilateral Norway–Pakistan selection.</div></div>
-    <div class="ach-card green"><div class="ach-icon">🎓</div><div class="ach-title">SEEF Scholarship (4-Year, 2020)</div><div class="ach-desc">Sindh Educational Endowment Fund merit scholarship covering the full BS Computer Science degree at IBA Sukkur. <a href="https://seef.sindh.gov.pk/" target="_blank">seef.sindh.gov.pk</a></div></div>
-    <div class="ach-card blue"><div class="ach-icon">📄</div><div class="ach-title">5 Research Papers Published</div><div class="ach-desc">Published in IEEE Access, IEEE (FIT 2024), Elsevier BSPC, and ACM Transactions — computer vision, medical imaging, and NLP.</div></div>
-    <div class="ach-card gold"><div class="ach-icon">🌍</div><div class="ach-title">9 Countries Explored</div><div class="ach-desc">Norway · Poland · Hungary · Austria · Czech Republic · Germany · Spain · Pakistan · Saudi Arabia — during the NTNU exchange &amp; personal travel.</div></div>
-    <div class="ach-card green"><div class="ach-icon">🤖</div><div class="ach-title">MS Thesis Defended</div><div class="ach-desc">Successfully defended Feb 2026 — ROI-guided multimodal VLMs for medical image lesion description generation.</div></div>
-    <div class="ach-card blue"><div class="ach-icon">⚡</div><div class="ach-title">HPC Access — Idun Cluster (NTNU)</div><div class="ach-desc">Access to NTNU's Idun HPC cluster for large-scale deep learning experiments during the NORPART-CONNECT fellowship.</div></div>
-  </div>
-
-  <div class="sec-label" style="margin-top:1.5rem">Sindh Educational Endowment Fund (SEEF) — Detail</div>
-  <div style="background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:1.2rem 1.4rem;font-size:.82rem;line-height:1.7;color:var(--muted)">
-    <p style="margin-bottom:.5rem"><strong style="color:var(--text)">Sindh Educational Endowment Fund (SEEF)</strong> is registered vide Trust Deed No. 625/2020. The programme provides need-based scholarships to meritorious students in Sindh for higher education. I was awarded the SEEF Scholarship in 2020, which supported my entire four-year BS Computer Science studies at Sukkur IBA University.</p>
-    <p><a href="https://seef.sindh.gov.pk/" target="_blank">Official SEEF portal →</a> &nbsp;·&nbsp; <a href="https://form-seef.com/" target="_blank">form-seef.com →</a></p>
-  </div>
-</div></div>
-
-
-<!-- ═══════════ CERTIFICATES ════════════════════════════ -->
-<div class="page" id="page-certificates"><div class="container">
-  <h2 class="sec-head">Certifications</h2>
-
-  <div class="sec-label">AI &amp; Deep Learning Specializations</div>
-  <div class="cert-grid">
-    <a href="https://coursera.org/share/0ae64a8759c46a599931fda05d56311d" target="_blank" class="cert-card"><img src="./assets/images/certificates/specilization_gen_ai.png" alt="Gen AI Learning Path" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">AI Specialization · Google Cloud</div><div class="cert-title">Introduction to Generative AI Learning Path</div><div class="cert-meta">April 3, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/a567259b0e27277455ebbf14b64ef49b" target="_blank" class="cert-card"><img src="./assets/images/certificates/intro_responsibleAI_applying.png" alt="Responsible AI Applying" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">AI Ethics · Google Cloud</div><div class="cert-title">Responsible AI: Applying AI Principles with Google Cloud</div><div class="cert-meta">April 3, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/b454f0303bed5b36a0a46284916127c2" target="_blank" class="cert-card"><img src="./assets/images/certificates/ai_responsible.png" alt="Intro Responsible AI" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">AI Ethics · Google Cloud</div><div class="cert-title">Introduction to Responsible AI</div><div class="cert-meta">April 3, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/c99276d3657e552165884ba02d8e1e75" target="_blank" class="cert-card"><img src="./assets/images/certificates/intro_llms.png" alt="Intro LLMs" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · Google Cloud</div><div class="cert-title">Introduction to Large Language Models</div><div class="cert-meta">April 3, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/4af4a60b27703c0ec421dc3a3753438d" target="_blank" class="cert-card"><img src="./assets/images/certificates/intro_genAI.png" alt="Intro GenAI" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · Google Cloud</div><div class="cert-title">Introduction to Generative AI</div><div class="cert-meta">April 2, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/a4daf1933fa496cbb742905fc01e5c2b" target="_blank" class="cert-card"><img src="./assets/images/certificates/rag_intro.png" alt="RAG Intro" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · Duke University</div><div class="cert-title">Introduction to Retrieval Augmented Generation (RAG)</div><div class="cert-meta">March 29, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/701e51631a923c2d906230f90f8291fb" target="_blank" class="cert-card"><img src="./assets/images/certificates/sequence_models.png" alt="Sequence Models" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · DeepLearning.AI</div><div class="cert-title">Sequence Models</div><div class="cert-meta">March 16, 2025 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/750b2d40d61eb434f7114f502287b716" target="_blank" class="cert-card"><img src="./assets/images/certificates/cnn.png" alt="CNN" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · DeepLearning.AI</div><div class="cert-title">Convolutional Neural Networks</div><div class="cert-meta">February 15, 2024 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/b66a7cc6e364760f64e562cf693a3543" target="_blank" class="cert-card"><img src="./assets/images/certificates/structuring_machine_learning.png" alt="Structuring ML" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · DeepLearning.AI</div><div class="cert-title">Structuring Machine Learning Projects</div><div class="cert-meta">February 8, 2024 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/f84ed8e2af13f7d1aceb812fc33560ff" target="_blank" class="cert-card"><img src="./assets/images/certificates/Hyperparameter.png" alt="Hyperparameter Tuning" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · DeepLearning.AI</div><div class="cert-title">Improving Deep Neural Networks: Hyperparameter Tuning, Regularization &amp; Optimization</div><div class="cert-meta">February 8, 2024 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/78fe455586f657676a78558e9d5412e1" target="_blank" class="cert-card"><img src="./assets/images/certificates/Neural Networks and Deep Learning.png" alt="Neural Networks" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Deep Learning · DeepLearning.AI</div><div class="cert-title">Neural Networks and Deep Learning</div><div class="cert-meta">March 1, 2023 · Coursera</div></div></a>
-  </div>
-
-  <div class="sec-label">Data Science &amp; Databases</div>
-  <div class="cert-grid">
-    <a href="https://coursera.org/share/58563abd7fb15320763d660a3631210c" target="_blank" class="cert-card"><img src="./assets/images/certificates/What is Data Science.png" alt="Data Science" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Data Science · IBM</div><div class="cert-title">What is Data Science?</div><div class="cert-meta">February 15, 2023 · Coursera</div></div></a>
-    <a href="https://www.datacamp.com/courses/introduction-to-relational-databases-in-sql" target="_blank" class="cert-card"><img src="./assets/images/certificates/Relational DB.PNG" alt="Relational Databases" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Database · DataCamp</div><div class="cert-title">Introduction to Relational Databases in SQL</div><div class="cert-meta">April 24, 2021 · DataCamp</div></div></a>
-    <a href="#" class="cert-card"><img src="./assets/images/certificates/SQL.PNG" alt="SQL" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Database · DataCamp</div><div class="cert-title">Introduction to SQL</div><div class="cert-meta">April 21, 2021 · DataCamp</div></div></a>
-  </div>
-
-  <div class="sec-label">Programming &amp; Web Development</div>
-  <div class="cert-grid">
-    <a href="https://coursera.org/share/fba6814c1197ab08366da5e38d51ffef" target="_blank" class="cert-card"><img src="./assets/images/certificates/Python.PNG" alt="Python" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Programming · University of Michigan</div><div class="cert-title">Programming for Everybody (Getting Started with Python)</div><div class="cert-meta">July 25, 2020 · Coursera</div></div></a>
-    <a href="https://coursera.org/share/d165f52ed1e931bf849f484ce40bdde6" target="_blank" class="cert-card"><img src="./assets/images/certificates/HTML5.PNG" alt="HTML5" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Web Development · University of Michigan</div><div class="cert-title">Introduction to HTML5</div><div class="cert-meta">July 24, 2020 · Coursera</div></div></a>
-    <a href="https://www.coursera.org/account/accomplishments/verify/3X43N3M79MCA" target="_blank" class="cert-card"><img src="./assets/images/certificates/Firebase.PNG" alt="Firebase" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Android Development · Coursera</div><div class="cert-title">Build a Firebase Android Application</div><div class="cert-meta">February 15, 2023 · Coursera</div></div></a>
-    <a href="https://www.sololearn.com/certificates/CT-NUKNC2KG" target="_blank" class="cert-card"><img src="./assets/images/certificates/Kotlin.png" alt="Kotlin" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Programming · Sololearn</div><div class="cert-title">Kotlin Fundamentals</div><div class="cert-meta">September 1, 2022 · Sololearn</div></div></a>
-  </div>
-
-  <div class="sec-label">Mathematics &amp; Engineering</div>
-  <div class="cert-grid">
-    <a href="https://coursera.org/share/6b818400b840c983352c78e31541e98d" target="_blank" class="cert-card"><img src="./assets/images/certificates/Mathematical_Thinking.png" alt="Mathematical Thinking" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Computer Science · UC San Diego / HSE</div><div class="cert-title">Mathematical Thinking in Computer Science</div><div class="cert-meta">July 14, 2020 · Coursera</div></div></a>
-    <a href="https://matlabacademy.mathworks.com/details/matlab-onramp/gettingstarted" target="_blank" class="cert-card"><img src="./assets/images/certificates/matlab.PNG" alt="MATLAB" class="cert-img" loading="lazy" /><div class="cert-body"><div class="cert-cat">Engineering · MathWorks</div><div class="cert-title">MATLAB Onramp</div><div class="cert-meta">March 23, 2022 · MathWorks Academy</div></div></a>
-  </div>
-</div></div>
-
-
-<!-- ── Footer ─────────────────────────────────────────── -->
-<footer>Abdul Manaf &nbsp;·&nbsp; Gjøvik, Norway &nbsp;·&nbsp; <a href="mailto:abdulmanafsahito@gmail.com">abdulmanafsahito@gmail.com</a> &nbsp;·&nbsp; <a href="https://scholar.google.com/citations?user=hjN9iEgAAAAJ&hl=en" target="_blank">Google Scholar</a> &nbsp;·&nbsp; <a href="https://github.com/abdulmanafsahito" target="_blank">GitHub</a> &nbsp;·&nbsp; <a href="https://abdulmanaf.me" target="_blank">abdulmanaf.me</a></footer>
-
-<script>
-  function showPage(id,btn){
-    document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-    document.querySelectorAll('.topnav-links button').forEach(b=>b.classList.remove('active'));
-    document.getElementById('page-'+id).classList.add('active');
-    btn.classList.add('active');
-    window.scrollTo({top:0,behavior:'smooth'});
-  }
-  function filterProjects(cat,btn){
-    document.querySelectorAll('.filt').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');
-    document.querySelectorAll('.proj-card').forEach(card=>{
-      const cats=(card.dataset.cat||'').split(' ');
-      card.classList.toggle('hidden',cat!=='all'&&!cats.includes(cat));
-    });
-  }
-</script>
-</body>
+    <script>
+      function showPage(id, btn) {
+        document
+          .querySelectorAll(".page")
+          .forEach((p) => p.classList.remove("active"));
+        document
+          .querySelectorAll(".topnav-links button")
+          .forEach((b) => b.classList.remove("active"));
+        document.getElementById("page-" + id).classList.add("active");
+        btn.classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+      function filterProjects(cat, btn) {
+        document
+          .querySelectorAll(".filt")
+          .forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        document.querySelectorAll(".proj-card").forEach((card) => {
+          const cats = (card.dataset.cat || "").split(" ");
+          card.classList.toggle("hidden", cat !== "all" && !cats.includes(cat));
+        });
+      }
+    </script>
+  </body>
 </html>
